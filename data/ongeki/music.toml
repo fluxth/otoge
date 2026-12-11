@@ -1,6 +1,6 @@
 name = "ongeki"
-count = 1121
-last_updated = "2026-11-26T11:42:52.275223897Z"
+count = 1124
+last_updated = "2026-12-10T17:29:23.874191117Z"
 
 [[songs]]
 id = "520100"
@@ -32664,7 +32664,7 @@ title_reading = "フカキヤクテキウンメイテイストヒア"
 artist = "猫足 蕾(CV.芹澤 優)「ワールドダイスター 夢のステラリウム」"
 date = "2026-11-26"
 image_id = "6289b5d72b7fb58c.png"
-is_new = true
+is_new = false
 is_lunatic = false
 is_bonus_track = false
 copyright = "©Sirius/Project WDS Developed and Published by KMS, inc."
@@ -32694,7 +32694,7 @@ title_reading = "テンノウスヘクタクル"
 artist = "猫足 蕾(CV.芹澤 優)、阿岐留カミラ(CV.若井友希)「ワールドダイスター 夢のステラリウム」"
 date = "2026-11-26"
 image_id = "9f9dfc36c0f87aca.png"
-is_new = true
+is_new = false
 is_lunatic = false
 is_bonus_track = false
 copyright = "©Sirius/Project WDS Developed and Published by KMS, inc."
@@ -32724,7 +32724,7 @@ title_reading = "セツタイニテリツヒセンケン"
 artist = "カトリナ・グリーベル(CV.天城サリー)、新妻八恵(CV.長縄まりあ)「ワールドダイスター 夢のステラリウム」"
 date = "2026-11-26"
 image_id = "2ae9f7966f5685d8.png"
-is_new = true
+is_new = false
 is_lunatic = false
 is_bonus_track = false
 copyright = "©Sirius/Project WDS Developed and Published by KMS, inc."
@@ -32746,6 +32746,93 @@ master = "12+"
 [songs.character]
 id = "0344"
 name = "新妻 八恵"
+
+[[songs]]
+id = "600103"
+title = "Yoiya Night"
+title_reading = "YOIYANIGHT"
+artist = "曲：EFFY／歌：R.B.P. [九條 楓(CV：佳村 はるか)、逢坂 茜(CV：大空 直美)、珠洲島 有栖(CV：長縄 まりあ)]、刹那[皇城 セツナ(CV：八巻 アンナ)]"
+date = "2026-12-10"
+image_id = "794caaa85e7df4ce.png"
+is_new = true
+is_lunatic = false
+is_bonus_track = false
+
+[songs.chapter]
+id = "80055"
+name = "Shooter's Dream 《R.B.P. & 刹那》"
+
+[songs.category]
+id = "06"
+name = "オンゲキ"
+
+[songs.levels]
+basic = "3"
+advanced = "7"
+expert = "10+"
+master = "13"
+
+[songs.character]
+id = "0013"
+name = "珠洲島 有栖"
+
+[[songs]]
+id = "600104"
+title = "ゼーレンヴァンデルング -Erinnerung-"
+title_reading = "セレンウアンテルンクERINNERUNG"
+artist = "曲：ke-ji(CERTIA)／歌：皇城 セツナ(CV：八巻 アンナ)"
+date = "2026-12-10"
+image_id = "a3c456c052de30d8.png"
+is_new = true
+is_lunatic = false
+is_bonus_track = false
+
+[songs.chapter]
+id = "80055"
+name = "Shooter's Dream 《R.B.P. & 刹那》"
+
+[songs.category]
+id = "06"
+name = "オンゲキ"
+
+[songs.levels]
+basic = "4"
+advanced = "8"
+expert = "11+"
+master = "13+"
+
+[songs.character]
+id = "0017"
+name = "皇城 セツナ"
+
+[[songs]]
+id = "600105"
+title = "伊邪那美"
+title_reading = "イサナミ"
+artist = "影虎。"
+date = "2026-12-10"
+image_id = "a626f761258d2dcb.png"
+is_new = true
+is_lunatic = false
+is_bonus_track = false
+
+[songs.chapter]
+id = "80055"
+name = "Shooter's Dream 《R.B.P. & 刹那》"
+
+[songs.category]
+id = "06"
+name = "オンゲキ"
+
+[songs.levels]
+basic = "6"
+advanced = "10"
+expert = "13+"
+master = "15"
+
+[songs.character]
+id = "0012"
+name = "逢坂 茜"
 
 [[categories]]
 id = "06"

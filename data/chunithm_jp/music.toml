@@ -1,90 +1,46 @@
 name = "chunithm_jp"
-count = 1782
-last_updated = "2026-11-26T11:42:52.052420683Z"
+count = 1778
+last_updated = "2026-12-10T17:29:24.040749996Z"
 
 [[songs]]
-id = "3070"
-title = "ふたりのスタートボタン"
-title_reading = "フタリノスタウトホタン"
-artist = "歌：リリー・ベイカー（CV：天城サリー）、草壁葵衣（CV：小山内怜央） 作詞・作編曲：TAG「ゲーセン少女と異文化交流」"
-image_id = "dc16c5b06bee8803.jpg"
+id = "3115"
+title = "Ex-Otogibanashi (Anime ver.)"
+title_reading = "EXOTOGIBANASHIANIMEVER"
+artist = "ryo (supercell), 月見ヤチヨ (cv.早見沙織)"
+image_id = "17909b3112f26d0a.jpg"
 category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "9"
-master = "13"
-
-[[songs]]
-id = "3071"
-title = "Amusing Flavor"
-title_reading = "AMUSINGFLAVOR"
-artist = "歌：リリー・ベイカー（CV：天城サリー） 作詞・作編曲：t+pazolite「ゲーセン少女と異文化交流」"
-image_id = "2da688b835c957b0.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "4"
-advanced = "8"
-expert = "12+"
-master = "14"
-
-[[songs]]
-id = "3065"
-title = "P-KATSU"
-title_reading = "PKATSU"
-artist = "P丸様。"
-image_id = "3ffbcba18598abf6.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "10"
-master = "13"
-
-[[songs]]
-id = "3066"
-title = "天天天国地獄国 (feat. ななひら & P丸様。)"
-title_reading = "テンテンテンコクシコクコクFEATナナヒラヒウマルサマ"
-artist = "Aiobahn +81"
-image_id = "d7918752c4fe334c.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "9"
-master = "13"
-
-[[songs]]
-id = "3057"
-title = "Your Reality (Kenji Mizuno Remix)"
-title_reading = "YOURREALITYKENJIMIZUNOREMIX"
-artist = "Dan Salvato／水野健治"
-image_id = "140d3c0253db6498.jpg"
-category = "POPS & ANIME"
-is_new = false
+is_new = true
 
 [songs.levels]
 basic = "2"
 advanced = "6"
-expert = "10"
-master = "14+"
+expert = "9+"
+master = "12+"
+ultima = "14"
 
 [[songs]]
-id = "3058"
-title = "LaVI-Bavellabion"
-title_reading = "LAVIBAVELLABION"
-artist = "三木谷奈々 SLAVE.V-V-R"
-image_id = "1c4aa68762d08b13.jpg"
+id = "3116"
+title = "Reply"
+title_reading = "REPLY"
+artist = "kz, かぐや (cv.夏吉ゆうこ)"
+image_id = "afeb2573e365b29c.jpg"
 category = "POPS & ANIME"
-is_new = false
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "5"
+expert = "9"
+master = "12+"
+
+[[songs]]
+id = "3099"
+title = "IRIS OUT"
+title_reading = "IRISOUT"
+artist = "米津玄師"
+image_id = "8f648853a59dd21c.jpg"
+category = "POPS & ANIME"
+is_new = true
 
 [songs.levels]
 basic = "2"
@@ -93,184 +49,34 @@ expert = "9+"
 master = "13+"
 
 [[songs]]
-id = "3086"
-title = "Colossus"
-title_reading = "COLOSSUS"
-artist = "加藤 浩義（ノイジークローク）"
-image_id = "cea4a5cb576a26d7.jpg"
+id = "3100"
+title = "GO GO PARADISE!!"
+title_reading = "GOGOPARADISE"
+artist = "GRANRODEO"
+image_id = "8012d672c8d6ef11.jpg"
 category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "2"
-advanced = "6"
-expert = "10"
-master = "14"
-
-[[songs]]
-id = "3041"
-title = "Glitch Street"
-title_reading = "GLITCHSTREET"
-artist = "KARUT「ブルーアーカイブ -Blue Archive-」"
-image_id = "b867b55593a36114.jpg"
-category = "POPS & ANIME"
-is_new = false
+is_new = true
 
 [songs.levels]
 basic = "3"
 advanced = "6"
-expert = "12"
-master = "14+"
-
-[[songs]]
-id = "3042"
-title = "Bunny Bunny Carrot Carrot"
-title_reading = "BUNNYBUNNYCARROTCARROT"
-artist = "Mitsukiyo「ブルーアーカイブ -Blue Archive-」"
-image_id = "917f92079061817f.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "10+"
-master = "14"
-
-[[songs]]
-id = "3035"
-title = "ときめき★メテオストライク"
-title_reading = "トキメキメテオストライク"
-artist = "水無瀬ミナミ (CV.田村ゆかり)「銀河特急 ミルキー☆サブウェイ」"
-image_id = "0c995f1f790f9666.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "9"
+expert = "9+"
 master = "12+"
 
 [[songs]]
-id = "3031"
-title = "シャオシャオ蘭々♪"
-title_reading = "シヤオシヤオランラン"
-artist = "いずれ菖蒲か杜若"
-image_id = "22e49ceacc2f334c.jpg"
+id = "3101"
+title = "ウィマーマ・サーガ"
+title_reading = "ウイマウマサウカ"
+artist = "しぐれうい (9) vs. しぐれうい (16)"
+image_id = "55b1ab2e8005f2c3.jpg"
 category = "POPS & ANIME"
-is_new = false
+is_new = true
 
 [songs.levels]
 basic = "3"
 advanced = "6"
 expert = "9"
-master = "13"
-
-[[songs]]
-id = "3032"
-title = "偉大なる悪魔は実は大天使パトラちゃん様なのだ！"
-title_reading = "イタイナルアクマハシツハタイテンシハトラチヤンサマナノタ"
-artist = "周防パトラ"
-image_id = "3aae93089e19306d.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "7"
-expert = "9+"
 master = "13+"
-
-[[songs]]
-id = "3005"
-title = "ハッピーラッキーチャッピー"
-title_reading = "ハツヒウラツキウチヤツヒウ"
-artist = "ano「タコピーの原罪」"
-image_id = "618ebb681eb66c2d.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "2"
-advanced = "5"
-expert = "8+"
-master = "11+"
-
-[[songs]]
-id = "3006"
-title = "Bling-Bang-Bang-Born"
-title_reading = "BLINGBANGBANGBORN"
-artist = "covered by 光吉猛修"
-image_id = "8923c7b04e976a54.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "2"
-advanced = "5"
-expert = "9"
-master = "13"
-
-[[songs]]
-id = "3007"
-title = "明日の私に幸あれ"
-title_reading = "アシタノワタシニサチアレ"
-artist = "ナナヲアカリ"
-image_id = "0293502f7cf9af2d.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "2"
-advanced = "5"
-expert = "9"
-master = "12+"
-
-[[songs]]
-id = "3088"
-title = "愛♡スクリ～ム！"
-title_reading = "アイスクリウム"
-artist = "AiScReam[黒澤ルビィ(CV.降幡 愛)、上原歩夢(CV.大西亜玖璃)、若菜四季(CV.大熊和奏)]"
-image_id = "746be3b1dd293756.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "2"
-advanced = "5"
-expert = "9+"
-master = "12+"
-
-[[songs]]
-id = "2584"
-title = "勇者"
-title_reading = "ユウシヤ"
-artist = "YOASOBI「葬送のフリーレン」"
-image_id = "a1b3309dc43d04d5.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "8+"
-master = "13"
-
-[[songs]]
-id = "2494"
-title = "アイドル"
-title_reading = "アイトル"
-artist = "YOASOBI"
-image_id = "8a7411e0baae4915.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "5"
-expert = "9+"
-master = "12+"
 
 [[songs]]
 id = "2010"
@@ -347,37 +153,6 @@ basic = "2"
 advanced = "6"
 expert = "9"
 master = "12+"
-
-[[songs]]
-id = "2586"
-title = "唱"
-title_reading = "シヨウ"
-artist = "Ado"
-image_id = "2274030518738fc8.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "2"
-advanced = "5"
-expert = "8"
-master = "12+"
-ultima = "14"
-
-[[songs]]
-id = "2491"
-title = "可愛くてごめん"
-title_reading = "カワイクテコメン"
-artist = "HoneyWorks feat. ちゅーたん(CV:早見沙織)"
-image_id = "175628cd37c4ac4e.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "5"
-expert = "9"
-master = "11+"
 
 [[songs]]
 id = "2176"
@@ -471,6 +246,66 @@ expert = "9"
 master = "13"
 
 [[songs]]
+id = "3035"
+title = "ときめき★メテオストライク"
+title_reading = "トキメキメテオストライク"
+artist = "水無瀬ミナミ (CV.田村ゆかり)「銀河特急 ミルキー☆サブウェイ」"
+image_id = "0c995f1f790f9666.jpg"
+category = "POPS & ANIME"
+is_new = false
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "9"
+master = "12+"
+
+[[songs]]
+id = "3070"
+title = "ふたりのスタートボタン"
+title_reading = "フタリノスタウトホタン"
+artist = "歌：リリー・ベイカー（CV：天城サリー）、草壁葵衣（CV：小山内怜央） 作詞・作編曲：TAG「ゲーセン少女と異文化交流」"
+image_id = "dc16c5b06bee8803.jpg"
+category = "POPS & ANIME"
+is_new = false
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "9"
+master = "13"
+
+[[songs]]
+id = "3071"
+title = "Amusing Flavor"
+title_reading = "AMUSINGFLAVOR"
+artist = "歌：リリー・ベイカー（CV：天城サリー） 作詞・作編曲：t+pazolite「ゲーセン少女と異文化交流」"
+image_id = "2da688b835c957b0.jpg"
+category = "POPS & ANIME"
+is_new = false
+
+[songs.levels]
+basic = "4"
+advanced = "8"
+expert = "12+"
+master = "14"
+
+[[songs]]
+id = "3005"
+title = "ハッピーラッキーチャッピー"
+title_reading = "ハツヒウラツキウチヤツヒウ"
+artist = "ano「タコピーの原罪」"
+image_id = "618ebb681eb66c2d.jpg"
+category = "POPS & ANIME"
+is_new = false
+
+[songs.levels]
+basic = "2"
+advanced = "5"
+expert = "8+"
+master = "11+"
+
+[[songs]]
 id = "2958"
 title = "僕達のギャグマンガ日和"
 title_reading = "ホクタチノキヤクマンカヒヨリ"
@@ -486,6 +321,21 @@ expert = "10+"
 master = "13+"
 
 [[songs]]
+id = "3007"
+title = "明日の私に幸あれ"
+title_reading = "アシタノワタシニサチアレ"
+artist = "ナナヲアカリ"
+image_id = "0293502f7cf9af2d.jpg"
+category = "POPS & ANIME"
+is_new = false
+
+[songs.levels]
+basic = "2"
+advanced = "5"
+expert = "9"
+master = "12+"
+
+[[songs]]
 id = "3003"
 title = "Choose!!!"
 title_reading = "CHOOSE"
@@ -498,7 +348,7 @@ is_new = false
 basic = "2"
 advanced = "5"
 expert = "9"
-master = "12"
+master = "11+"
 
 [[songs]]
 id = "2896"
@@ -592,34 +442,19 @@ expert = "8+"
 master = "12"
 
 [[songs]]
-id = "2618"
-title = "ReCoda"
-title_reading = "RECODA"
-artist = "TRUE「響け！ユーフォニアム３」"
-image_id = "5b6356563af4005e.jpg"
+id = "3006"
+title = "Bling-Bang-Bang-Born"
+title_reading = "BLINGBANGBANGBORN"
+artist = "covered by 光吉猛修"
+image_id = "8923c7b04e976a54.jpg"
 category = "POPS & ANIME"
 is_new = false
 
 [songs.levels]
 basic = "2"
-advanced = "6"
-expert = "8+"
-master = "12"
-
-[[songs]]
-id = "2675"
-title = "トゥッティ！"
-title_reading = "トウツテイ"
-artist = "北宇治カルテット [黄前久美子 (CV.黒沢ともよ)、加藤葉月 (CV.朝井彩加)、川島緑輝 (CV.豊田萌絵)、高坂麗奈 (CV.安済知佳)]「響け！ユーフォニアム」"
-image_id = "2d4fcdec9e2ee004.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "9+"
-master = "12+"
+advanced = "5"
+expert = "9"
+master = "13"
 
 [[songs]]
 id = "2653"
@@ -635,81 +470,6 @@ basic = "2"
 advanced = "5"
 expert = "9"
 master = "11+"
-
-[[songs]]
-id = "2497"
-title = "アイデン貞貞メルトダウン"
-title_reading = "アイテンテイテイメルトタウン"
-artist = "えなこ feat. P丸様。「お兄ちゃんはおしまい！」"
-image_id = "9db02942734bd7a7.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "5"
-expert = "9+"
-master = "11+"
-
-[[songs]]
-id = "2498"
-title = "ひめごと＊クライシスターズ"
-title_reading = "ヒメコトクライシスタウス"
-artist = "ONIMAI SISTERS（高野麻里佳・石原夏織・金元寿子・津田美波）「お兄ちゃんはおしまい！」"
-image_id = "95cceb2d69e05cd0.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "9+"
-master = "13"
-
-[[songs]]
-id = "2585"
-title = "カオスが極まる"
-title_reading = "カオスカキワマル"
-artist = "UNISON SQUARE GARDEN「ブルーロック」"
-image_id = "b77408768afa58d4.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "10"
-master = "13+"
-
-[[songs]]
-id = "2492"
-title = "トウキョウ・シャンディ・ランデヴ feat. 花譜, ツミキ"
-title_reading = "トウキヨウシヤンテイランテウ"
-artist = "MAISONdes"
-image_id = "9159db0de6b0c305.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "2"
-advanced = "6"
-expert = "10"
-master = "13"
-
-[[songs]]
-id = "2490"
-title = "ALIVE"
-title_reading = "ALIVE"
-artist = "ClariS「リコリス・リコイル」"
-image_id = "b7ec25d973052f3c.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "9"
-master = "12+"
 
 [[songs]]
 id = "2172"
@@ -877,21 +637,6 @@ expert = "9"
 master = "11"
 
 [[songs]]
-id = "2504"
-title = "とまどい→レシピ"
-title_reading = "トマトイレシヒ"
-artist = "みかくにんぐッ！「未確認で進行形」"
-image_id = "38f77941c4eb6fc7.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "8"
-master = "11+"
-
-[[songs]]
 id = "244"
 title = "回レ！雪月花"
 title_reading = "マワレセツケツカ"
@@ -921,21 +666,6 @@ basic = "3"
 advanced = "5"
 expert = "11"
 master = "14"
-
-[[songs]]
-id = "2495"
-title = "STORM"
-title_reading = "STORM"
-artist = "JAM Project featuring 水木一郎、影山ヒロノブ"
-image_id = "9d4b0ac6f5244d48.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "2"
-advanced = "5"
-expert = "9"
-master = "12"
 
 [[songs]]
 id = "2806"
@@ -1042,6 +772,21 @@ basic = "3"
 advanced = "5"
 expert = "9+"
 master = "11+"
+
+[[songs]]
+id = "3088"
+title = "愛♡スクリ～ム！"
+title_reading = "アイスクリウム"
+artist = "AiScReam[黒澤ルビィ(CV.降幡 愛)、上原歩夢(CV.大西亜玖璃)、若菜四季(CV.大熊和奏)]"
+image_id = "746be3b1dd293756.jpg"
+category = "POPS & ANIME"
+is_new = false
+
+[songs.levels]
+basic = "2"
+advanced = "5"
+expert = "9+"
+master = "12+"
 
 [[songs]]
 id = "2920"
@@ -1286,36 +1031,6 @@ expert = "8"
 master = "12"
 
 [[songs]]
-id = "560"
-title = "未来イマジネーション！"
-title_reading = "ミライイマシネウシヨン"
-artist = "SPRiNGS「温泉むすめ」"
-image_id = "9018fbf8969ec5c1.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "5"
-expert = "9"
-master = "11+"
-
-[[songs]]
-id = "561"
-title = "純情-SAKURA-"
-title_reading = "シユンシヨウSAKURA"
-artist = "SPRiNGS「温泉むすめ」"
-image_id = "eff4f213a2328a1f.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "9+"
-master = "13+"
-
-[[songs]]
 id = "562"
 title = "青春サイダー"
 title_reading = "セイシユンサイタウ"
@@ -1478,7 +1193,7 @@ is_new = false
 basic = "3"
 advanced = "5"
 expert = "8+"
-master = "12"
+master = "12+"
 
 [[songs]]
 id = "2482"
@@ -1740,36 +1455,6 @@ master = "12+"
 ultima = "14"
 
 [[songs]]
-id = "2542"
-title = "Burn it All"
-title_reading = "BURNITALL"
-artist = "Cosmograph「勝利の女神：NIKKE」"
-image_id = "b98972fbfd78a11d.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "7"
-expert = "12"
-master = "14+"
-
-[[songs]]
-id = "2543"
-title = "Stronghold LandEater"
-title_reading = "STRONGHOLDLANDEATER"
-artist = "Cosmograph「勝利の女神：NIKKE」"
-image_id = "b5af61d989302ad5.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "11"
-master = "13+"
-
-[[songs]]
 id = "2816"
 title = "RE Aoharu"
 title_reading = "REAOHARU"
@@ -1816,6 +1501,36 @@ expert = "9+"
 master = "13+"
 
 [[songs]]
+id = "3041"
+title = "Glitch Street"
+title_reading = "GLITCHSTREET"
+artist = "KARUT「ブルーアーカイブ -Blue Archive-」"
+image_id = "b867b55593a36114.jpg"
+category = "POPS & ANIME"
+is_new = false
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "12"
+master = "14+"
+
+[[songs]]
+id = "3042"
+title = "Bunny Bunny Carrot Carrot"
+title_reading = "BUNNYBUNNYCARROTCARROT"
+artist = "Mitsukiyo「ブルーアーカイブ -Blue Archive-」"
+image_id = "917f92079061817f.jpg"
+category = "POPS & ANIME"
+is_new = false
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "10+"
+master = "14"
+
+[[songs]]
 id = "2308"
 title = "Advance（CHUNITHM edit）"
 title_reading = "ADVANCECHUNITHMEDIT"
@@ -1828,6 +1543,51 @@ is_new = false
 basic = "2"
 advanced = "6"
 expert = "10"
+master = "13+"
+
+[[songs]]
+id = "3086"
+title = "Colossus"
+title_reading = "COLOSSUS"
+artist = "加藤 浩義（ノイジークローク）"
+image_id = "cea4a5cb576a26d7.jpg"
+category = "POPS & ANIME"
+is_new = false
+
+[songs.levels]
+basic = "2"
+advanced = "6"
+expert = "10"
+master = "14"
+
+[[songs]]
+id = "3057"
+title = "Your Reality (Kenji Mizuno Remix)"
+title_reading = "YOURREALITYKENJIMIZUNOREMIX"
+artist = "Dan Salvato／水野健治"
+image_id = "140d3c0253db6498.jpg"
+category = "POPS & ANIME"
+is_new = false
+
+[songs.levels]
+basic = "2"
+advanced = "6"
+expert = "10"
+master = "14+"
+
+[[songs]]
+id = "3058"
+title = "LaVI-Bavellabion"
+title_reading = "LAVIBAVELLABION"
+artist = "三木谷奈々 SLAVE.V-V-R"
+image_id = "1c4aa68762d08b13.jpg"
+category = "POPS & ANIME"
+is_new = false
+
+[songs.levels]
+basic = "2"
+advanced = "5"
+expert = "9+"
 master = "13+"
 
 [[songs]]
@@ -1921,6 +1681,36 @@ expert = "9+"
 master = "13"
 
 [[songs]]
+id = "3065"
+title = "P-KATSU"
+title_reading = "PKATSU"
+artist = "P丸様。"
+image_id = "3ffbcba18598abf6.jpg"
+category = "POPS & ANIME"
+is_new = false
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "10"
+master = "13"
+
+[[songs]]
+id = "3066"
+title = "天天天国地獄国 (feat. ななひら & P丸様。)"
+title_reading = "テンテンテンコクシコクコクFEATナナヒラヒウマルサマ"
+artist = "Aiobahn +81"
+image_id = "d7918752c4fe334c.jpg"
+category = "POPS & ANIME"
+is_new = false
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "9"
+master = "13"
+
+[[songs]]
 id = "2225"
 title = "過去を喰らう"
 title_reading = "カコヲクラウ"
@@ -1949,6 +1739,21 @@ basic = "3"
 advanced = "5"
 expert = "9"
 master = "13"
+
+[[songs]]
+id = "3032"
+title = "偉大なる悪魔は実は大天使パトラちゃん様なのだ！"
+title_reading = "イタイナルアクマハシツハタイテンシハトラチヤンサマナノタ"
+artist = "周防パトラ"
+image_id = "3aae93089e19306d.jpg"
+category = "POPS & ANIME"
+is_new = false
+
+[songs.levels]
+basic = "3"
+advanced = "7"
+expert = "9+"
+master = "13+"
 
 [[songs]]
 id = "2677"
@@ -2240,36 +2045,6 @@ expert = "10"
 master = "13"
 
 [[songs]]
-id = "2587"
-title = "美少女無罪♡パイレーツ"
-title_reading = "ヒシヨウシヨムサイハイレウツ"
-artist = "宝鐘マリン（ホロライブ）"
-image_id = "6d85a62c5e9dcae8.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "9+"
-master = "12+"
-
-[[songs]]
-id = "2499"
-title = "Stellar Stellar"
-title_reading = "STELLARSTELLAR"
-artist = "星街すいせい（ホロライブ）"
-image_id = "b1b2a6153daf67e7.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "10"
-master = "13+"
-
-[[songs]]
 id = "2446"
 title = "#あくあ色ぱれっと"
 title_reading = "アクアイロハレツト"
@@ -2315,6 +2090,21 @@ expert = "8"
 master = "11+"
 
 [[songs]]
+id = "3031"
+title = "シャオシャオ蘭々♪"
+title_reading = "シヤオシヤオランラン"
+artist = "いずれ菖蒲か杜若"
+image_id = "22e49ceacc2f334c.jpg"
+category = "POPS & ANIME"
+is_new = false
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "9"
+master = "13"
+
+[[songs]]
 id = "2900"
 title = "一旦ステイ TONIGHT"
 title_reading = "イツタンステイTONIGHT"
@@ -2358,21 +2148,6 @@ basic = "3"
 advanced = "5"
 expert = "9+"
 master = "13"
-
-[[songs]]
-id = "2496"
-title = "さくゆいたいそう"
-title_reading = "サクユイタイソウ"
-artist = "さくゆい"
-image_id = "da2cdaccbcc16009.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "9+"
-master = "11+"
 
 [[songs]]
 id = "2253"
@@ -2463,6 +2238,66 @@ basic = "2"
 advanced = "5"
 expert = "9+"
 master = "11"
+
+[[songs]]
+id = "3187"
+title = "メルト CPK! Remix (かぐや ver.)"
+title_reading = "メルトCPKREMIX"
+artist = "ryo (supercell), かぐや (cv.夏吉ゆうこ)"
+image_id = "601b32e2a5c1947a.jpg"
+category = "niconico"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "9+"
+master = "14"
+
+[[songs]]
+id = "3102"
+title = "いますぐ輪廻"
+title_reading = "イマスクリンネ"
+artist = "なきそ"
+image_id = "8b925b2224127b9a.jpg"
+category = "niconico"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "10+"
+master = "14"
+
+[[songs]]
+id = "3103"
+title = "バゥムクゥヘン・エンドロゥル"
+title_reading = "ハウムクウヘンエントロウル"
+artist = "雨良 Amala"
+image_id = "413ed50579b517bc.jpg"
+category = "niconico"
+is_new = true
+
+[songs.levels]
+basic = "2"
+advanced = "5"
+expert = "9+"
+master = "13"
+
+[[songs]]
+id = "3104"
+title = "愛言葉V"
+title_reading = "アイコトハV"
+artist = "DECO*27"
+image_id = "c0a47889ba5a72df.jpg"
+category = "niconico"
+is_new = true
+
+[songs.levels]
+basic = "2"
+advanced = "5"
+expert = "9"
+master = "12+"
 
 [[songs]]
 id = "3052"
@@ -2598,7 +2433,7 @@ is_new = false
 basic = "3"
 advanced = "6"
 expert = "10"
-master = "12+"
+master = "13"
 ultima = "14"
 
 [[songs]]
@@ -3552,21 +3387,6 @@ expert = "9"
 master = "12+"
 
 [[songs]]
-id = "2611"
-title = "匿名M"
-title_reading = "トクメイM"
-artist = "ピノキオピー"
-image_id = "64720792e35377e7.jpg"
-category = "niconico"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "8+"
-master = "13"
-
-[[songs]]
 id = "2589"
 title = "ÅMARA (大未来電脳)"
 title_reading = "AMARAタイミライテンノウ"
@@ -3774,21 +3594,6 @@ is_new = false
 basic = "2"
 advanced = "6"
 expert = "10+"
-master = "13+"
-
-[[songs]]
-id = "2508"
-title = "リレイアウター"
-title_reading = "リレイアウタウ"
-artist = "稲葉曇"
-image_id = "e6ff48a21f6f9dea.jpg"
-category = "niconico"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "9"
 master = "13+"
 
 [[songs]]
@@ -4606,7 +4411,7 @@ master = "11+"
 id = "2152"
 title = "帝国少女"
 title_reading = "テイコクシヨウシヨ"
-artist = "R Sound Design "
+artist = "R Sound Design"
 image_id = "4c7212a14cfbec13.jpg"
 category = "niconico"
 is_new = false
@@ -5082,21 +4887,6 @@ basic = "3"
 advanced = "6"
 expert = "9+"
 master = "13+"
-
-[[songs]]
-id = "1007"
-title = "ベノム"
-title_reading = "ヘノム"
-artist = "かいりきベア"
-image_id = "04e93a25ca5b2e8f.jpg"
-category = "niconico"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "9"
-master = "12+"
 
 [[songs]]
 id = "983"
@@ -5807,21 +5597,6 @@ expert = "13"
 master = "14+"
 
 [[songs]]
-id = "515"
-title = "ヒビカセ"
-title_reading = "ヒヒカセ"
-artist = "GigaReol"
-image_id = "a64212b7df88bddd.jpg"
-category = "niconico"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "5"
-expert = "9"
-master = "13"
-
-[[songs]]
 id = "594"
 title = "ゴーストルール"
 title_reading = "コウストルウル"
@@ -5880,21 +5655,6 @@ basic = "2"
 advanced = "5"
 expert = "8+"
 master = "12+"
-
-[[songs]]
-id = "595"
-title = "頓珍漢の宴"
-title_reading = "トンチンカンノエン"
-artist = "ピノキオピー"
-image_id = "ead0c860ee74d442.jpg"
-category = "niconico"
-is_new = false
-
-[songs.levels]
-basic = "3"
-advanced = "6"
-expert = "10"
-master = "14"
 
 [[songs]]
 id = "577"
@@ -6676,7 +6436,7 @@ is_new = false
 basic = "2"
 advanced = "5"
 expert = "8"
-master = "11+"
+master = "12"
 
 [[songs]]
 id = "279"
@@ -7162,7 +6922,7 @@ is_new = false
 basic = "3"
 advanced = "5"
 expert = "9+"
-master = "13"
+master = "13+"
 ultima = "14"
 
 [[songs]]
@@ -7321,6 +7081,21 @@ advanced = "6"
 expert = "9"
 master = "13"
 ultima = "14"
+
+[[songs]]
+id = "3105"
+title = "CENSORED!!"
+title_reading = "CENSORED"
+artist = "t+pazolite"
+image_id = "20e622b5483f5d05.jpg"
+category = "東方Project"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "7+"
+expert = "11+"
+master = "14+"
 
 [[songs]]
 id = "3067"
@@ -7671,7 +7446,7 @@ master = "12"
 id = "2412"
 title = "幻想症候群"
 title_reading = "ケンソウシントロウム"
-artist = "幽閉サテライト"
+artist = "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)"
 image_id = "6eaa253ac1a572fa.jpg"
 category = "東方Project"
 is_new = false
@@ -8226,7 +8001,7 @@ master = "13+"
 id = "1073"
 title = "ポーカーフェイス"
 title_reading = "ホウカウフエイス"
-artist = "少女フラクタル"
+artist = "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:HiZuMi、奥山ナマリ)"
 image_id = "1e26b31755b91518.jpg"
 category = "東方Project"
 is_new = false
@@ -8979,7 +8754,7 @@ master = "12+"
 id = "549"
 title = "色は匂へど散りぬるを"
 title_reading = "イロハニオヘトチリヌルヲ"
-artist = "幽閉サテライト"
+artist = "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)"
 image_id = "031a0545ca9c489b.jpg"
 category = "東方Project"
 is_new = false
@@ -9084,7 +8859,7 @@ master = "14"
 id = "426"
 title = "華鳥風月"
 title_reading = "カチヨウフウケツ"
-artist = "幽閉サテライト"
+artist = "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)"
 image_id = "6c2e56be54f35d83.jpg"
 category = "東方Project"
 is_new = false
@@ -9265,7 +9040,7 @@ master = "12+"
 id = "377"
 title = "泡沫、哀のまほろば"
 title_reading = "ウタカタアイノマホロハ"
-artist = "幽閉サテライト"
+artist = "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)"
 image_id = "841eecc396c5059a.jpg"
 category = "東方Project"
 is_new = false
@@ -9416,7 +9191,7 @@ master = "14+"
 id = "292"
 title = "月に叢雲華に風"
 title_reading = "ツキニムラクモハナニカセ"
-artist = "幽閉サテライト"
+artist = "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)"
 image_id = "b12c25f87b1d036e.jpg"
 category = "東方Project"
 is_new = false
@@ -9500,7 +9275,7 @@ is_new = false
 basic = "3"
 advanced = "6"
 expert = "9+"
-master = "13+"
+master = "14"
 
 [[songs]]
 id = "177"
@@ -10168,7 +9943,7 @@ is_new = false
 basic = "3"
 advanced = "7"
 expert = "12+"
-master = "14+"
+master = "14"
 
 [[songs]]
 id = "3085"
@@ -10348,7 +10123,7 @@ is_new = false
 basic = "4"
 advanced = "8+"
 expert = "13"
-master = "14+"
+master = "15"
 
 [[songs]]
 id = "2385"
@@ -10438,7 +10213,7 @@ is_new = false
 basic = "4"
 advanced = "8+"
 expert = "13"
-master = "14+"
+master = "15"
 
 [[songs]]
 id = "33"
@@ -11225,6 +11000,51 @@ expert = "13+"
 master = "15"
 
 [[songs]]
+id = "3188"
+title = "Triumph & Regret"
+title_reading = "TRIUMPHREGRET"
+artist = "typeMARS"
+image_id = "4edc7351df06a43c.jpg"
+category = "VARIETY"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "7"
+expert = "11+"
+master = "15"
+
+[[songs]]
+id = "3106"
+title = "終の舞姫"
+title_reading = "ツイノマイヒメ"
+artist = "Se-U-Ra"
+image_id = "40281e8c1c17a86c.jpg"
+category = "VARIETY"
+is_new = true
+
+[songs.levels]
+basic = "4"
+advanced = "7+"
+expert = "13"
+master = "15"
+
+[[songs]]
+id = "3107"
+title = "It Go"
+title_reading = "ITGO"
+artist = "answearingmachine"
+image_id = "84abc7f9479597f4.jpg"
+category = "VARIETY"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "7"
+expert = "13"
+master = "14+"
+
+[[songs]]
 id = "2533"
 title = "ΩΩPARTS"
 title_reading = "OOPARTS"
@@ -11390,6 +11210,66 @@ expert = "10+"
 master = "13"
 
 [[songs]]
+id = "3119"
+title = "サイクルヒット"
+title_reading = "サイクルヒツト"
+artist = "葛西ハーコーズ"
+image_id = "a064bf850ece4055.jpg"
+category = "VARIETY"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "11+"
+master = "14"
+
+[[songs]]
+id = "3120"
+title = "Avenue"
+title_reading = "AVENUE"
+artist = "aran"
+image_id = "f204147b6f3029a7.jpg"
+category = "VARIETY"
+is_new = true
+
+[songs.levels]
+basic = "2"
+advanced = "5"
+expert = "10+"
+master = "13"
+
+[[songs]]
+id = "3121"
+title = "Riot in the System feat. 社築"
+title_reading = "RIOTINTHESYSTEMFEATヤシロキスク"
+artist = "Laur & Massive New Krew"
+image_id = "fb363bfb34af3912.jpg"
+category = "VARIETY"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "11"
+master = "14"
+
+[[songs]]
+id = "3122"
+title = "Sequence Breaker"
+title_reading = "SEQUENCEBREAKER"
+artist = "Kobaryo feat. Shinonome Interface"
+image_id = "407a637fbb748440.jpg"
+category = "VARIETY"
+is_new = true
+
+[songs.levels]
+basic = "4"
+advanced = "7+"
+expert = "12"
+master = "14+"
+
+[[songs]]
 id = "2536"
 title = "D-Birth"
 title_reading = "DBIRTH"
@@ -11527,7 +11407,7 @@ master = "14+"
 [[songs]]
 id = "2987"
 title = "Imprinting"
-title_reading = "IMRINTING"
+title_reading = "IMPRINTING"
 artist = "Sakuzyo"
 image_id = "7e446b403499e42c.jpg"
 category = "VARIETY"
@@ -11537,7 +11417,7 @@ is_new = false
 basic = "3"
 advanced = "8"
 expert = "12+"
-master = "14"
+master = "14+"
 
 [[songs]]
 id = "599"
@@ -11778,6 +11658,21 @@ basic = "4"
 advanced = "8"
 expert = "13+"
 master = "15"
+
+[[songs]]
+id = "3096"
+title = "QUATTUORUX"
+title_reading = "QUATTUORUX"
+artist = "打打だいず Vs. Tanchiky Vs. からめる"
+image_id = "d3da5bd4d8f17a68.jpg"
+category = "VARIETY"
+is_new = true
+
+[songs.levels]
+basic = "4"
+advanced = "8"
+expert = "12+"
+master = "14+"
 
 [[songs]]
 id = "2353"
@@ -12605,7 +12500,7 @@ is_new = false
 [songs.levels]
 basic = "5"
 advanced = "8"
-expert = "12+"
+expert = "13"
 master = "15"
 
 [[songs]]
@@ -12620,7 +12515,7 @@ is_new = false
 [songs.levels]
 basic = "3"
 advanced = "6"
-expert = "9+"
+expert = "11"
 master = "14"
 
 [[songs]]
@@ -13124,7 +13019,7 @@ is_new = false
 basic = "3"
 advanced = "6"
 expert = "9"
-master = "13"
+master = "13+"
 
 [[songs]]
 id = "625"
@@ -14071,7 +13966,7 @@ is_new = false
 basic = "3"
 advanced = "7+"
 expert = "13+"
-master = "15"
+master = "14+"
 
 [[songs]]
 id = "3018"
@@ -14086,6 +13981,36 @@ is_new = false
 basic = "4"
 advanced = "7+"
 expert = "13+"
+master = "15"
+
+[[songs]]
+id = "3108"
+title = "浮世絵横丁"
+title_reading = "ウキヨエヨコチヨウ"
+artist = "魔界都市ニイガタ（黄泉路テヂーモ×dawn-system×かゆき）"
+image_id = "4365fc520d73aab0.jpg"
+category = "VARIETY"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "12+"
+master = "14+"
+
+[[songs]]
+id = "3131"
+title = "furioso melodia"
+title_reading = "FURIOSOMELODIA"
+artist = "witch's slave"
+image_id = "899a0ae2824e22c0.jpg"
+category = "VARIETY"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "11+"
 master = "15"
 
 [[songs]]
@@ -16086,8 +16011,8 @@ is_new = false
 [songs.levels]
 basic = "5"
 advanced = "7+"
-expert = "13"
-master = "14+"
+expert = "13+"
+master = "15"
 
 [[songs]]
 id = "2145"
@@ -16312,7 +16237,7 @@ is_new = false
 basic = "5"
 advanced = "9+"
 expert = "12"
-master = "14"
+master = "14+"
 
 [[songs]]
 id = "2362"
@@ -16348,7 +16273,7 @@ master = "14"
 id = "2364"
 title = "MAXRAGE"
 title_reading = "MAXRAGE"
-artist = "EBIMAYO "
+artist = "EBIMAYO"
 image_id = "3750ec77d0041c2d.jpg"
 category = "ゲキマイ"
 is_new = false
@@ -16356,7 +16281,7 @@ is_new = false
 [songs.levels]
 basic = "4"
 advanced = "9"
-expert = "12"
+expert = "12+"
 master = "14"
 
 [[songs]]
@@ -16810,6 +16735,21 @@ expert = "12+"
 master = "15"
 
 [[songs]]
+id = "3097"
+title = "OTOGEMA"
+title_reading = "OTOGEMA"
+artist = "ビートまりお"
+image_id = "00bc31d9dc03ec80.jpg"
+category = "ゲキマイ"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "10"
+master = "13"
+
+[[songs]]
 id = "3020"
 title = "勦滅"
 title_reading = "ソウメツ"
@@ -16821,7 +16761,7 @@ is_new = false
 [songs.levels]
 basic = "4"
 advanced = "8"
-expert = "13"
+expert = "13+"
 master = "14+"
 
 [[songs]]
@@ -16831,7 +16771,7 @@ title_reading = "THECURSEDDOLL"
 artist = "清風明月（Drop×葉月ゆら）"
 image_id = "a7d27a036b837457.jpg"
 category = "ゲキマイ"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "2"
@@ -16846,7 +16786,7 @@ title_reading = "OBORO"
 artist = "ヒゲドライバー"
 image_id = "8b83d79f9f04ef92.jpg"
 category = "ゲキマイ"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -16883,7 +16823,7 @@ basic = "3"
 advanced = "7"
 expert = "9+"
 master = "13"
-ultima = "14"
+ultima = "14+"
 
 [[songs]]
 id = "160"
@@ -16898,7 +16838,7 @@ is_new = false
 basic = "3"
 advanced = "6"
 expert = "9+"
-master = "11+"
+master = "12"
 
 [[songs]]
 id = "227"
@@ -17313,7 +17253,7 @@ title_reading = "EARTHLYLIGHT"
 artist = "曲：ヘリP／歌：Trium Tone＆⊿TRiEDGE"
 image_id = "48a7e89c165d2724.jpg"
 category = "ゲキマイ"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -17613,7 +17553,7 @@ title_reading = "GLITTERGLITTER"
 artist = "曲：睦月周平／歌：星咲 あかり(CV：赤尾 ひかる)"
 image_id = "2650b46574977bcf.jpg"
 category = "ゲキマイ"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "2"
@@ -18678,7 +18618,7 @@ title_reading = "ZITRONECTAR"
 artist = "Reku Mochizuki"
 image_id = "902ba3ccf0771d31.jpg"
 category = "ゲキマイ"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "4"
@@ -20241,7 +20181,7 @@ master = "12"
 id = "439"
 title = "哀しみ集め"
 title_reading = "カナシミアツメ"
-artist = "幽閉サテライト"
+artist = "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:金森ゆう、HiZuMi)"
 image_id = "3c283d55b0bb5031.jpg"
 category = "ORIGINAL"
 is_new = false
@@ -20943,7 +20883,7 @@ is_new = false
 basic = "3"
 advanced = "7"
 expert = "9+"
-master = "13"
+master = "13+"
 
 [[songs]]
 id = "699"
@@ -25781,6 +25721,135 @@ expert = "9"
 master = "13"
 
 [[songs]]
+id = "3109"
+title = "薄明アーカイブ"
+title_reading = "ハクメイアウカイフ"
+artist = "雪乃イト feat. ツルシマアンナ"
+image_id = "6c5bccf913f502f1.jpg"
+category = "ORIGINAL"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "10"
+master = "13+"
+
+[[songs]]
+id = "3110"
+title = "冥王"
+title_reading = "メイオウ"
+artist = "d.j.ァネイロ feat.モリスレイ"
+image_id = "2f2e2fcf6facb26e.jpg"
+category = "ORIGINAL"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "11"
+master = "15"
+
+[[songs]]
+id = "3111"
+title = "メイクアップ♡マイえんじぇる！"
+title_reading = "メイクアツフマイエンシエル"
+artist = "ハム feat.すずしろ"
+image_id = "0343bfe32849fafe.jpg"
+category = "ORIGINAL"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "9"
+master = "13"
+
+[[songs]]
+id = "3112"
+title = "cryonova"
+title_reading = "CRYONOVA"
+artist = "crayvxn"
+image_id = "9d95928326cc33bc.jpg"
+category = "ORIGINAL"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "7"
+expert = "11"
+master = "14+"
+
+[[songs]]
+id = "3195"
+title = "RiZiNG ENERZY -Overclock-"
+title_reading = "RIZINGENERZYOVERCLOCK"
+artist = "Reku Mochizuki"
+image_id = "7dcf490661de1c53.jpg"
+category = "ORIGINAL"
+is_new = true
+
+[songs.levels]
+basic = "4"
+advanced = "9+"
+expert = "13+"
+master = "15"
+
+[[songs]]
+id = "3114"
+title = "十万年の孤独"
+title_reading = "シユウマンネンノコトク"
+artist = "tokiwa feat.Es"
+image_id = "ab6fc75f9294bdd6.jpg"
+category = "ORIGINAL"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "10"
+master = "14+"
+
+[[songs]]
+id = "8336"
+title = "ウニ"
+title_reading = "ウニ"
+artist = "Adeliae"
+image_id = "139bfd84b9b3e336.jpg"
+category = "niconico"
+is_new = true
+
+[songs.worlds_end]
+kanji = "避"
+star = "5"
+
+[[songs]]
+id = "8337"
+title = "ハイファイ☆デイズ"
+title_reading = "ハイフアイテイス"
+artist = "佐々木千枝、櫻井桃華、市原仁奈、龍崎薫、赤城みりあ「アイドルマスター シンデレラガールズ」"
+image_id = "9bbb24200cc6905e.jpg"
+category = "POPS & ANIME"
+is_new = true
+
+[songs.worlds_end]
+kanji = "跳"
+star = "3"
+
+[[songs]]
+id = "8338"
+title = "玩具狂奏曲 -終焉-"
+title_reading = "カンクキヨウソウキヨクシユウエン"
+artist = "きくお"
+image_id = "420240a0b6b60fee.jpg"
+category = "ORIGINAL"
+is_new = true
+
+[songs.worlds_end]
+kanji = "蔵"
+star = "9"
+
+[[songs]]
 id = "8333"
 title = "アージェントシンメトリー"
 title_reading = "アウシエントシンメトリウ"
@@ -26015,19 +26084,6 @@ kanji = "割"
 star = "5"
 
 [[songs]]
-id = "8311"
-title = "可愛くてごめん"
-title_reading = "カワイクテコメン"
-artist = "HoneyWorks feat. ちゅーたん(CV:早見沙織)"
-image_id = "35e7324e46b3a22a.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.worlds_end]
-kanji = "狂"
-star = "5"
-
-[[songs]]
 id = "8312"
 title = "GIGA BLAST"
 title_reading = "GIGABLAST"
@@ -26158,58 +26214,6 @@ kanji = "狂"
 star = "9"
 
 [[songs]]
-id = "8299"
-title = "BRAND NEW STARS!! (ALKALOID ver.)"
-title_reading = "BRANDNEWSTARSALKALOIDVER"
-artist = "歌：ALKALOID 作詞：こだまさおり　作曲：桑原聖（Arte Refact）、編曲：脇眞富（Arte Refact）"
-image_id = "86481b9da6806332.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.worlds_end]
-kanji = "招"
-star = "9"
-
-[[songs]]
-id = "8300"
-title = "Blue Noise"
-title_reading = "BLUENOISE"
-artist = "from PACA PACA PASSION"
-image_id = "c63c789ece25b7ce.jpg"
-category = "VARIETY"
-is_new = false
-
-[songs.worlds_end]
-kanji = "敷"
-star = "3"
-
-[[songs]]
-id = "8301"
-title = "Sunlight Starlight"
-title_reading = "SUNLIGHTSTARLIGHT"
-artist = "Palme"
-image_id = "28c669042470b64d.jpg"
-category = "ORIGINAL"
-is_new = false
-
-[songs.worlds_end]
-kanji = "蔵"
-star = "7"
-
-[[songs]]
-id = "8295"
-title = "カオスが極まる"
-title_reading = "カオスカキワマル"
-artist = "UNISON SQUARE GARDEN「ブルーロック」"
-image_id = "893eaf6ba8e6f9d8.jpg"
-category = "POPS & ANIME"
-is_new = false
-
-[songs.worlds_end]
-kanji = "両"
-star = "1"
-
-[[songs]]
 id = "8296"
 title = "What's up? Pop!"
 title_reading = "WHATSUPPOP"
@@ -26247,32 +26251,6 @@ is_new = false
 [songs.worlds_end]
 kanji = "改"
 star = "5"
-
-[[songs]]
-id = "8293"
-title = "花と、雪と、ドラムンベース。"
-title_reading = "ハナトユキトトラムンヘウス"
-artist = "kanone feat. せんざい"
-image_id = "59c87fe70c1afc2a.jpg"
-category = "ゲキマイ"
-is_new = false
-
-[songs.worlds_end]
-kanji = "撃"
-star = "7"
-
-[[songs]]
-id = "8294"
-title = "Ever green Never end"
-title_reading = "EVERGREENNEVEREND"
-artist = "月鈴 白奈(CV:高野 麻里佳)"
-image_id = "1398c296ce9d34f8.jpg"
-category = "イロドリミドリ"
-is_new = false
-
-[songs.worlds_end]
-kanji = "翔"
-star = "3"
 
 [[songs]]
 id = "8289"
@@ -26444,19 +26422,6 @@ kanji = "？"
 star = "5"
 
 [[songs]]
-id = "8227"
-title = "Trackless wilderness"
-title_reading = "TRACKLESSWILDERNESS"
-artist = "Noah"
-image_id = "629be924b3383e08.jpg"
-category = "ORIGINAL"
-is_new = false
-
-[songs.worlds_end]
-kanji = "狂"
-star = "7"
-
-[[songs]]
 id = "8198"
 title = "巫女みこナース・愛のテーマ"
 title_reading = "ミコミコナウスアイノテウマ"
@@ -26467,19 +26432,6 @@ is_new = false
 
 [songs.worlds_end]
 kanji = "狂"
-star = "3"
-
-[[songs]]
-id = "8185"
-title = "ロキ"
-title_reading = "ロキ"
-artist = "みきとP"
-image_id = "c954f41a791b9413.jpg"
-category = "niconico"
-is_new = false
-
-[songs.worlds_end]
-kanji = "割"
 star = "3"
 
 [[songs]]

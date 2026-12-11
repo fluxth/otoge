@@ -1,6 +1,6 @@
 name = "maimai_jp"
-count = 1621
-last_updated = "2026-12-04T03:45:44.005227686Z"
+count = 1620
+last_updated = "2026-12-10T17:29:24.047512605Z"
 
 [[songs]]
 id = "1200"
@@ -7803,23 +7803,6 @@ expert = "11+"
 master = "12+"
 
 [[songs]]
-id = "478"
-title = "好き！雪！本気マジック"
-title_reading = "スキユキマシマシツク"
-artist = "Mitchie M"
-image_id = "3441d9d72badccd7.png"
-category = "niconico＆ボーカロイド"
-version = "19002"
-is_new = false
-is_locked = false
-
-[songs.levels]
-basic = "4"
-advanced = "8"
-expert = "11"
-master = "12"
-
-[[songs]]
 id = "390"
 title = "スターナイトスノウ"
 title_reading = "スタアナイトスノウ"
@@ -7920,23 +7903,6 @@ basic = "5"
 advanced = "8+"
 expert = "12+"
 master = "14"
-
-[[songs]]
-id = "539"
-title = "共感覚おばけ"
-title_reading = "キヨウカンカクオハケ"
-artist = "ササノマリイ"
-image_id = "5f3e8e0ffeaf0312.png"
-category = "niconico＆ボーカロイド"
-version = "19006"
-is_new = false
-is_locked = false
-
-[songs.levels]
-basic = "5"
-advanced = "7+"
-expert = "10+"
-master = "13"
 
 [[songs]]
 id = "772"
@@ -13047,23 +13013,6 @@ expert = "10+"
 master = "13+"
 
 [[songs]]
-id = "169"
-title = "劣等上等"
-title_reading = "レツトウシヨウトウ"
-artist = "Giga / Vivid BAD SQUAD × 鏡音リン・レン「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」"
-image_id = "f84641830aac8678.png"
-category = "niconico＆ボーカロイド"
-version = "21009"
-is_new = false
-is_locked = false
-
-[songs.dx_levels]
-basic = "4"
-advanced = "6"
-expert = "10"
-master = "13"
-
-[[songs]]
 id = "314"
 title = "アスノヨゾラ哨戒班"
 title_reading = "アスノヨソラシヨウカイハン"
@@ -13351,23 +13300,6 @@ basic = "4"
 advanced = "7+"
 expert = "10+"
 master = "14"
-
-[[songs]]
-id = "173"
-title = "自傷無色"
-title_reading = "シシヨウムシヨク"
-artist = "ササノマリイ / 25時、ナイトコードで。 × 初音ミク「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」"
-image_id = "49cc18d720e1c23d.png"
-category = "niconico＆ボーカロイド"
-version = "21009"
-is_new = false
-is_locked = false
-
-[songs.dx_levels]
-basic = "2"
-advanced = "5"
-expert = "9"
-master = "12+"
 
 [[songs]]
 id = "697"
@@ -14000,23 +13932,6 @@ is_locked = false
 basic = "4"
 advanced = "7"
 expert = "10+"
-master = "13"
-
-[[songs]]
-id = "340"
-title = "ディカディズム"
-title_reading = "テイカテイスム"
-artist = "ぬゆり"
-image_id = "1ef2747493f2d184.png"
-category = "niconico＆ボーカロイド"
-version = "21511"
-is_new = false
-is_locked = false
-
-[songs.dx_levels]
-basic = "2"
-advanced = "7"
-expert = "9+"
 master = "13"
 
 [[songs]]
@@ -26020,6 +25935,78 @@ expert = "12"
 master = "14"
 
 [[songs]]
+id = "1449"
+title = "メッちゅう殴打"
+title_reading = "メツチユウオウタ"
+artist = "STEAKA feat.山田じぇみ子"
+image_id = "359a8a2c0d28bbd5.png"
+category = "オンゲキ＆CHUNITHM"
+version = "27008"
+release = "2026-12-10"
+is_new = true
+is_locked = false
+
+[songs.dx_levels]
+basic = "3"
+advanced = "6"
+expert = "11"
+master = "13+"
+
+[[songs]]
+id = "1451"
+title = "Elusive Enforcer"
+title_reading = "ELUSIVEENFORCER"
+artist = "K-forest vs. Reku Mochizuki"
+image_id = "308b1d82aec07df8.png"
+category = "オンゲキ＆CHUNITHM"
+version = "27008"
+release = "2026-12-10"
+is_new = true
+is_locked = true
+
+[songs.dx_levels]
+basic = "4"
+advanced = "8"
+expert = "11+"
+master = "13+"
+
+[[songs]]
+id = "1452"
+title = "うたかたのせかいで"
+title_reading = "ウタカタノセカイテ"
+artist = "DJ Raisei vs. Setca. feat.nayuta"
+image_id = "0dc0527bbe7a310c.png"
+category = "オンゲキ＆CHUNITHM"
+version = "27008"
+release = "2026-12-10"
+is_new = true
+is_locked = true
+
+[songs.dx_levels]
+basic = "5"
+advanced = "8+"
+expert = "12"
+master = "14"
+
+[[songs]]
+id = "1450"
+title = "ガチ恋ラビリンス"
+title_reading = "カチコイラヒリンス"
+artist = "森羅万象"
+image_id = "bdcf1920bf11dd67.png"
+category = "オンゲキ＆CHUNITHM"
+version = "27008"
+release = "2026-12-10"
+is_new = true
+is_locked = true
+
+[songs.dx_levels]
+basic = "4"
+advanced = "7"
+expert = "11+"
+master = "13+"
+
+[[songs]]
 id = "0"
 title = "ごはん食べヨ"
 title_reading = "コハンタヘヨ"
@@ -26446,7 +26433,7 @@ category = "ゲーム＆バラエティ"
 version = "27002"
 release = "2026-10-02"
 is_new = false
-is_locked = true
+is_locked = false
 
 [songs.dx_levels]
 basic = "4"
@@ -26464,7 +26451,7 @@ category = "ゲーム＆バラエティ"
 version = "27002"
 release = "2026-10-02"
 is_new = false
-is_locked = true
+is_locked = false
 
 [songs.dx_levels]
 basic = "6"
@@ -26481,7 +26468,7 @@ image_id = "9c54817b391c3af8.png"
 category = "niconico＆ボーカロイド"
 version = "27007"
 release = "2026-12-04"
-is_new = true
+is_new = false
 is_locked = false
 
 [songs.dx_levels]
@@ -26499,7 +26486,7 @@ image_id = "4fe42e7eebfd49a0.png"
 category = "niconico＆ボーカロイド"
 version = "27007"
 release = "2026-12-04"
-is_new = true
+is_new = false
 is_locked = false
 
 [songs.dx_levels]
@@ -26517,7 +26504,7 @@ image_id = "f0639968e79fb3ce.png"
 category = "niconico＆ボーカロイド"
 version = "27007"
 release = "2026-12-04"
-is_new = true
+is_new = false
 is_locked = false
 
 [songs.dx_levels]
@@ -26535,7 +26522,7 @@ image_id = "dfe04488004e6f37.png"
 category = "niconico＆ボーカロイド"
 version = "27007"
 release = "2026-12-04"
-is_new = true
+is_new = false
 is_locked = false
 
 [songs.dx_levels]

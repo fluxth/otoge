@@ -7,10 +7,10 @@ Music games metadata
 | Game                                                           | Songs | Last Updated |               Database                |
 | -------------------------------------------------------------- | ----: | :----------: | :-----------------------------------: |
 | [CHUNITHM (International)](https://chunithm.sega.com/)         |  1652 |  2026-10-22  | [View](data/chunithm_intl/music.toml) |
-| [CHUNITHM (Japan)](https://chunithm.sega.jp/)                  |  1782 |  2026-11-26  |  [View](data/chunithm_jp/music.toml)  |
+| [CHUNITHM (Japan)](https://chunithm.sega.jp/)                  |  1778 |  2026-12-10  |  [View](data/chunithm_jp/music.toml)  |
 | [maimai DX (International)](https://maimai.sega.com/)          |  1467 |  2026-07-23  |  [View](data/maimai_intl/music.toml)  |
-| [maimai DX (Japan)](https://maimai.sega.jp/)                   |  1621 |  2026-12-04  |   [View](data/maimai_jp/music.toml)   |
-| [O.N.G.E.K.I.](https://ongeki.sega.jp/)                        |  1121 |  2026-11-26  |    [View](data/ongeki/music.toml)     |
+| [maimai DX (Japan)](https://maimai.sega.jp/)                   |  1620 |  2026-12-10  |   [View](data/maimai_jp/music.toml)   |
+| [O.N.G.E.K.I.](https://ongeki.sega.jp/)                        |  1124 |  2026-12-10  |    [View](data/ongeki/music.toml)     |
 | [Polaris Chord](https://p.eagate.573.jp/game/polarischord/pc/) |   435 |  2026-12-04  | [View](data/polarischord/music.toml)  |
 | [pop'n music](https://p.eagate.573.jp/game/popn/popn29/)       |  1984 |  2026-11-25  |   [View](data/popnmusic/music.toml)   |
 | [SOUND VOLTEX](https://p.eagate.573.jp/game/sdvx/vii/)         |  2200 |  2026-10-01  |  [View](data/soundvoltex/music.toml)  |
