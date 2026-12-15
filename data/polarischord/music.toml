@@ -1,6 +1,6 @@
 name = "polarischord"
-count = 435
-last_updated = "2026-12-04T03:45:44.325003883Z"
+count = 436
+last_updated = "2026-12-15T06:26:30.650146071Z"
 
 [[songs]]
 id = "77b0f98b7f247b0251da420959ed4717"
@@ -7383,6 +7383,22 @@ easy = 2
 normal = 5
 hard = 8
 influence = 11
+
+[[songs.categories]]
+bitflag = 6
+slug = "original"
+name = "オリジナル"
+
+[[songs]]
+id = "3d8c34d1181276dc4d5ed99ffad56595"
+title = "Daydreaming…"
+artist = "Mono. feat.恋摘もなか"
+
+[songs.levels]
+easy = 2
+normal = 6
+hard = 10
+influence = 12
 
 [[songs.categories]]
 bitflag = 6
