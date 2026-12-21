@@ -13,7 +13,7 @@ otoge = { path = "../lib" }
 reqwest = { version = "=0.13.5", features = ["form", "json", "query"] }
 serde = "=1.0.230"
 scraper = "=0.29.0"
-tokio = { version = "=1.54.2", features = ["full"] }
+tokio = { version = "=1.55.0", features = ["full"] }
 toml = "=1.2.3"
 tracing = "=0.1.45"
 tracing-subscriber = { version = "=0.3.24", features = ["env-filter"] }
