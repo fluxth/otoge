@@ -1,6 +1,21 @@
 name = "chunithm_jp"
-count = 1778
-last_updated = "2026-12-10T17:29:24.040749996Z"
+count = 1781
+last_updated = "2026-12-24T09:39:40.399313456Z"
+
+[[songs]]
+id = "3189"
+title = "ムリムリ進化論"
+title_reading = "ムリムリシンカロン"
+artist = "ナナヲアカリ「わたしが恋人になれるわけないじゃん、ムリムリ!（※ムリじゃなかった!?）」"
+image_id = "8c5b5ed7a627e35f.jpg"
+category = "POPS & ANIME"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "7"
+expert = "9+"
+master = "13+"
 
 [[songs]]
 id = "3115"
@@ -9,7 +24,7 @@ title_reading = "EXOTOGIBANASHIANIMEVER"
 artist = "ryo (supercell), 月見ヤチヨ (cv.早見沙織)"
 image_id = "17909b3112f26d0a.jpg"
 category = "POPS & ANIME"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "2"
@@ -25,7 +40,7 @@ title_reading = "REPLY"
 artist = "kz, かぐや (cv.夏吉ゆうこ)"
 image_id = "afeb2573e365b29c.jpg"
 category = "POPS & ANIME"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -40,7 +55,7 @@ title_reading = "IRISOUT"
 artist = "米津玄師"
 image_id = "8f648853a59dd21c.jpg"
 category = "POPS & ANIME"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "2"
@@ -55,7 +70,7 @@ title_reading = "GOGOPARADISE"
 artist = "GRANRODEO"
 image_id = "8012d672c8d6ef11.jpg"
 category = "POPS & ANIME"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -70,7 +85,7 @@ title_reading = "ウイマウマサウカ"
 artist = "しぐれうい (9) vs. しぐれうい (16)"
 image_id = "55b1ab2e8005f2c3.jpg"
 category = "POPS & ANIME"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -2240,13 +2255,43 @@ expert = "9+"
 master = "11"
 
 [[songs]]
+id = "3117"
+title = "クローバー♧クラブ -C♧C-"
+title_reading = "クロウハウクラフCC"
+artist = "ゆうゆ"
+image_id = "84b2d4c035907151.jpg"
+category = "niconico"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "6"
+expert = "10"
+master = "14"
+
+[[songs]]
+id = "3118"
+title = "金の聖夜霜雪に朽ちて"
+title_reading = "コカネノセイヤソウセツニクチテ"
+artist = "デッドボールP"
+image_id = "2f3febe8a5cf99bf.jpg"
+category = "niconico"
+is_new = true
+
+[songs.levels]
+basic = "3"
+advanced = "7"
+expert = "10"
+master = "13"
+
+[[songs]]
 id = "3187"
 title = "メルト CPK! Remix (かぐや ver.)"
 title_reading = "メルトCPKREMIX"
 artist = "ryo (supercell), かぐや (cv.夏吉ゆうこ)"
 image_id = "601b32e2a5c1947a.jpg"
 category = "niconico"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -2261,7 +2306,7 @@ title_reading = "イマスクリンネ"
 artist = "なきそ"
 image_id = "8b925b2224127b9a.jpg"
 category = "niconico"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -2276,7 +2321,7 @@ title_reading = "ハウムクウヘンエントロウル"
 artist = "雨良 Amala"
 image_id = "413ed50579b517bc.jpg"
 category = "niconico"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "2"
@@ -2291,7 +2336,7 @@ title_reading = "アイコトハV"
 artist = "DECO*27"
 image_id = "c0a47889ba5a72df.jpg"
 category = "niconico"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "2"
@@ -5324,6 +5369,7 @@ basic = "4"
 advanced = "7"
 expert = "10+"
 master = "14"
+ultima = "15"
 
 [[songs]]
 id = "780"
@@ -7089,7 +7135,7 @@ title_reading = "CENSORED"
 artist = "t+pazolite"
 image_id = "20e622b5483f5d05.jpg"
 category = "東方Project"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -11006,7 +11052,7 @@ title_reading = "TRIUMPHREGRET"
 artist = "typeMARS"
 image_id = "4edc7351df06a43c.jpg"
 category = "VARIETY"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -11021,7 +11067,7 @@ title_reading = "ツイノマイヒメ"
 artist = "Se-U-Ra"
 image_id = "40281e8c1c17a86c.jpg"
 category = "VARIETY"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "4"
@@ -11036,7 +11082,7 @@ title_reading = "ITGO"
 artist = "answearingmachine"
 image_id = "84abc7f9479597f4.jpg"
 category = "VARIETY"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -11216,7 +11262,7 @@ title_reading = "サイクルヒツト"
 artist = "葛西ハーコーズ"
 image_id = "a064bf850ece4055.jpg"
 category = "VARIETY"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -11231,7 +11277,7 @@ title_reading = "AVENUE"
 artist = "aran"
 image_id = "f204147b6f3029a7.jpg"
 category = "VARIETY"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "2"
@@ -11246,7 +11292,7 @@ title_reading = "RIOTINTHESYSTEMFEATヤシロキスク"
 artist = "Laur & Massive New Krew"
 image_id = "fb363bfb34af3912.jpg"
 category = "VARIETY"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -11261,7 +11307,7 @@ title_reading = "SEQUENCEBREAKER"
 artist = "Kobaryo feat. Shinonome Interface"
 image_id = "407a637fbb748440.jpg"
 category = "VARIETY"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "4"
@@ -11666,7 +11712,7 @@ title_reading = "QUATTUORUX"
 artist = "打打だいず Vs. Tanchiky Vs. からめる"
 image_id = "d3da5bd4d8f17a68.jpg"
 category = "VARIETY"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "4"
@@ -13990,7 +14036,7 @@ title_reading = "ウキヨエヨコチヨウ"
 artist = "魔界都市ニイガタ（黄泉路テヂーモ×dawn-system×かゆき）"
 image_id = "4365fc520d73aab0.jpg"
 category = "VARIETY"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -14005,7 +14051,7 @@ title_reading = "FURIOSOMELODIA"
 artist = "witch's slave"
 image_id = "899a0ae2824e22c0.jpg"
 category = "VARIETY"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -16741,7 +16787,7 @@ title_reading = "OTOGEMA"
 artist = "ビートまりお"
 image_id = "00bc31d9dc03ec80.jpg"
 category = "ゲキマイ"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -25719,6 +25765,7 @@ basic = "1"
 advanced = "4"
 expert = "9"
 master = "13"
+ultima = "15+"
 
 [[songs]]
 id = "3109"
@@ -25727,7 +25774,7 @@ title_reading = "ハクメイアウカイフ"
 artist = "雪乃イト feat. ツルシマアンナ"
 image_id = "6c5bccf913f502f1.jpg"
 category = "ORIGINAL"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -25742,7 +25789,7 @@ title_reading = "メイオウ"
 artist = "d.j.ァネイロ feat.モリスレイ"
 image_id = "2f2e2fcf6facb26e.jpg"
 category = "ORIGINAL"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -25757,7 +25804,7 @@ title_reading = "メイクアツフマイエンシエル"
 artist = "ハム feat.すずしろ"
 image_id = "0343bfe32849fafe.jpg"
 category = "ORIGINAL"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -25772,7 +25819,7 @@ title_reading = "CRYONOVA"
 artist = "crayvxn"
 image_id = "9d95928326cc33bc.jpg"
 category = "ORIGINAL"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -25787,7 +25834,7 @@ title_reading = "RIZINGENERZYOVERCLOCK"
 artist = "Reku Mochizuki"
 image_id = "7dcf490661de1c53.jpg"
 category = "ORIGINAL"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "4"
@@ -25802,7 +25849,7 @@ title_reading = "シユウマンネンノコトク"
 artist = "tokiwa feat.Es"
 image_id = "ab6fc75f9294bdd6.jpg"
 category = "ORIGINAL"
-is_new = true
+is_new = false
 
 [songs.levels]
 basic = "3"
@@ -25817,7 +25864,7 @@ title_reading = "ウニ"
 artist = "Adeliae"
 image_id = "139bfd84b9b3e336.jpg"
 category = "niconico"
-is_new = true
+is_new = false
 
 [songs.worlds_end]
 kanji = "避"
@@ -25830,7 +25877,7 @@ title_reading = "ハイフアイテイス"
 artist = "佐々木千枝、櫻井桃華、市原仁奈、龍崎薫、赤城みりあ「アイドルマスター シンデレラガールズ」"
 image_id = "9bbb24200cc6905e.jpg"
 category = "POPS & ANIME"
-is_new = true
+is_new = false
 
 [songs.worlds_end]
 kanji = "跳"
@@ -25843,7 +25890,7 @@ title_reading = "カンクキヨウソウキヨクシユウエン"
 artist = "きくお"
 image_id = "420240a0b6b60fee.jpg"
 category = "ORIGINAL"
-is_new = true
+is_new = false
 
 [songs.worlds_end]
 kanji = "蔵"

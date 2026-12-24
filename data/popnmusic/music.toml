@@ -1,6 +1,6 @@
 name = "popnmusic"
-count = 1984
-last_updated = "2026-12-16T13:51:14.038958290Z"
+count = 2038
+last_updated = "2026-12-24T09:39:48.759847028Z"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf5c5nkzweHq1YseUw7h7mDLjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -1145,6 +1145,30 @@ id = "4"
 name = "jubeat"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf74VUmBoaP4bfFhwY/K2W3XjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ボンバーテクノ"
+title = "Amazing Bomberman"
+artist = "TESSEI TOJO"
+
+[songs.levels]
+light = "9"
+normal = "27"
+hyper = "41"
+ex = "45"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "2"
+name = "DanceDanceRevolution"
+
+[[songs.bemani]]
+id = "4"
+name = "jubeat"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfyUbczpD0L8yLarDZ%2Bx0D/7jqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "アイリッシュミソロジー"
 title = "Amulet of Enbarr"
@@ -1206,6 +1230,30 @@ ex = "41"
 [songs.version]
 id = "22"
 name = "pop'n music ラピストリア"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf%2BKxHzN%2BT%2BSy6IrKaPd%2ButLjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "エモーショナルJ-ポップ"
+title = "ANEMONE"
+artist = 'BEMANI Sound Team "HuΣeR × Yvya" feat.紫村 花澄'
+
+[songs.levels]
+light = "8"
+normal = "24"
+hyper = "34"
+ex = "41"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs.bemani]]
+id = "3"
+name = "GITADORA"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf8GvL2rqkCKEKxQe%2BtiqiIfjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -1447,6 +1495,22 @@ id = "23"
 name = "pop'n music éclale"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf%2Bda1Pwlevpm6PDPxtU26znjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "コスモボヤージュ"
+title = "astral_dismantle"
+artist = "ARForest feat.nayuta"
+
+[songs.levels]
+light = "11"
+normal = "28"
+hyper = "40"
+ex = "47"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf8VcPGaGSQOWhd1LIOJbX8bjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "ヒーリングフュージョン"
 title = "Atlantic Spotted Dolphin"
@@ -1543,6 +1607,26 @@ name = "BEMANI"
 [[songs.recommendation_categories]]
 id = "8"
 name = "クラシック"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf8eY/OR5M35TGDyrwhlh8/bjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "エデン"
+title = "AVEL"
+artist = 'BEMANI Sound Team "Power Of Nature"'
+
+[songs.levels]
+light = "18"
+normal = "34"
+hyper = "43"
+ex = "49"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "3"
+name = "GITADORA"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf74zMeqKqZ2djhMTBo0cF6PjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -2307,6 +2391,26 @@ name = "SOUND VOLTEX"
 [[songs.bemani]]
 id = "9"
 name = "ノスタルジア"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf%2Bsv2ReVyOyl/ztOr5oTqI7jqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ラウドロック"
+title = "BLAKE"
+artist = "A.T.park"
+
+[songs.levels]
+light = "10"
+normal = "27"
+hyper = "40"
+ex = "46"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "2"
+name = "DanceDanceRevolution"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf2tQWwMH2GxNWnen1/HHLXDjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -3705,6 +3809,26 @@ id = "6"
 name = "SOUND VOLTEX"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfydeLYWmU6ghRIocjbpM8jDjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ハイパンク(UPPER)"
+title = "cobalt(UPPER)"
+artist = "Des-ROW・組スペシアル"
+
+[songs.levels]
+light = "20"
+normal = "35"
+hyper = "41"
+ex = "47"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "6"
+name = "SOUND VOLTEX"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfySonvQg2X6D72UCYnc4JiTjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "モンドロック"
 title = "CODENAME:APRIL"
@@ -3887,6 +4011,30 @@ ex = "39"
 [songs.version]
 id = "21"
 name = "pop'n music Sunny Park"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf29gqiiAUuv4q3f/fH4zAWXjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ブレイクコア"
+title = "Cookie Bouquets"
+artist = "L.E.D. vs TOMOSUKE fw.crimm"
+
+[songs.levels]
+light = "12"
+normal = "28"
+hyper = "38"
+ex = "47"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs.bemani]]
+id = "5"
+name = "REFLEC BEAT"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfzQNljhTKF6bJuaWZh5m5uLjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -4415,6 +4563,26 @@ id = "21"
 name = "pop'n music Sunny Park"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf12kCjzoQurRIU6bGiwTC%2BLjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ケルティックトランスステップ"
+title = "Dawn Saga"
+artist = "Nhato"
+
+[songs.levels]
+light = "15"
+normal = "32"
+hyper = "42"
+ex = "48"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf3/iwrWq7NnkoJrT4W38Q3XjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "ビートロック３"
 title = "Days"
@@ -4861,6 +5029,22 @@ ex = "47"
 [songs.version]
 id = "18"
 name = "pop'n music 18 せんごく列伝"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf5azNkz8JwjINQGb/SvszsLjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "彗星ブギ"
+title = "DOKIDOKI☆シューティングスター"
+artist = "豚乙女"
+
+[songs.levels]
+light = "13"
+normal = "32"
+hyper = "41"
+ex = "46"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf/xMp/Dm8/j1QP02Cztb%2BzTjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -5435,6 +5619,26 @@ ex = "43"
 [songs.version]
 id = "18"
 name = "pop'n music 18 せんごく列伝"
+
+[[songs.bemani]]
+id = "2"
+name = "DanceDanceRevolution"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf3UIA0yY5S/Rzo7uhsrfzEnjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ＮＵスタイルロカビリー(UPPER)"
+title = "Electronic or Treat!(UPPER)"
+artist = "PON"
+
+[songs.levels]
+light = "13"
+normal = "32"
+hyper = "41"
+ex = "47"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
 
 [[songs.bemani]]
 id = "2"
@@ -6453,6 +6657,54 @@ id = "24"
 name = "pop'n music うさぎと猫と少年の夢"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf3Po6YbNoX%2B0dkHurijbGWDjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "トランスコア BAND"
+title = "Flower-Band ver.-"
+artist = "B.E.L"
+
+[songs.levels]
+light = "17"
+normal = "31"
+hyper = "41"
+ex = "48"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs.bemani]]
+id = "2"
+name = "DanceDanceRevolution"
+
+[[songs.bemani]]
+id = "3"
+name = "GITADORA"
+
+[[songs.bemani]]
+id = "4"
+name = "jubeat"
+
+[[songs.bemani]]
+id = "5"
+name = "REFLEC BEAT"
+
+[[songs.bemani]]
+id = "6"
+name = "SOUND VOLTEX"
+
+[[songs.bemani]]
+id = "7"
+name = "BeatStream"
+
+[[songs.bemani]]
+id = "9"
+name = "ノスタルジア"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf61SOJ1BSz%2BfIevjVnwuh0PjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "スペースワルツ"
 title = "flutter"
@@ -6534,6 +6786,42 @@ normal = "25"
 [songs.version]
 id = "5"
 name = "pop'n music 5"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf9uqkJDhxwv87zJdRd6e5kzjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "J-ダンスポップ BAND"
+title = "Follow Tomorrow -fleufleu Edition-"
+artist = "fleufleu"
+
+[songs.levels]
+light = "9"
+normal = "26"
+hyper = "38"
+ex = "44"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs.bemani]]
+id = "2"
+name = "DanceDanceRevolution"
+
+[[songs.bemani]]
+id = "3"
+name = "GITADORA"
+
+[[songs.bemani]]
+id = "4"
+name = "jubeat"
+
+[[songs.bemani]]
+id = "6"
+name = "SOUND VOLTEX"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfyHEWg8CEerTocTg8SMLxWrjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -8028,6 +8316,26 @@ id = "27"
 name = "pop'n music UniLab"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf3j5i9irDPmS5ppcOpcGSWPjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "アラビアンハードダンス"
+title = "High & Low"
+artist = "Shouya Namai"
+
+[songs.levels]
+light = "14"
+normal = "30"
+hyper = "41"
+ex = "48"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "2"
+name = "DanceDanceRevolution"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf9yQEjNMbla1KSgMbQypg9/jqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "SFネオポップ"
 title = "High Gravity"
@@ -8090,6 +8398,22 @@ ex = "46"
 [songs.version]
 id = "27"
 name = "pop'n music UniLab"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfzitDIfMXIIcIrrMbUJaRJzjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ジャックポット"
+title = "Hold the Pickles!!"
+artist = "山本真央樹"
+
+[songs.levels]
+light = "14"
+normal = "30"
+hyper = "42"
+ex = "48"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf7hTOjUskzhROrHpdx6wMxvjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -9196,6 +9520,34 @@ ex = "47"
 [songs.version]
 id = "27"
 name = "pop'n music UniLab"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf6ov/DEpmi9z0p3yfEEeeSXjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ミラクルダンスポップ"
+title = "It's my Miracle"
+artist = "Another Infinity feat. Mayumi Morinaga"
+
+[songs.levels]
+light = "9"
+normal = "26"
+hyper = "37"
+ex = "43"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs.bemani]]
+id = "4"
+name = "jubeat"
+
+[[songs.bemani]]
+id = "5"
+name = "REFLEC BEAT"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfzD09vExclpySzRJC8mol93jqlJZiNmv0LO5pxg%2B6Kdv"
@@ -10705,6 +11057,22 @@ id = "16"
 name = "pop'n music 16 PARTY♪"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfzcr6OpU1CDGUs8Twy9cWpDjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "リトルロック(UPPER)"
+title = "Little Rock Overture(UPPER)"
+artist = "惑星計画"
+
+[songs.levels]
+light = "18"
+normal = "29"
+hyper = "37"
+ex = "46"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf7pELMKOWgUp8rLw9AkajffjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "ラフロック"
 title = "LOL！"
@@ -11547,6 +11915,50 @@ id = "6"
 name = "SOUND VOLTEX"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf7c5TbVMAWryiWGZUBEm9jDjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "激辛コア"
+title = "MAX KARAI"
+artist = "Hommarju"
+
+[songs.levels]
+light = "16"
+normal = "32"
+hyper = "44"
+ex = "49"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfyfOlbWdPkIttHoteEWr3BPjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ラブリーブチアゲポップ BAND"
+title = "MAX LOVE - 鐘の音が止む前に -"
+artist = "Mar.na"
+
+[songs.levels]
+light = "8"
+normal = "26"
+hyper = "35"
+ex = "43"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs.bemani]]
+id = "2"
+name = "DanceDanceRevolution"
+
+[[songs.bemani]]
+id = "3"
+name = "GITADORA"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfxjRDM4BViveECIZ2W/MQYzjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "メガネユーロ"
 title = "ME-GA-NE-HA-ZU-SE"
@@ -12223,6 +12635,26 @@ id = "6"
 name = "SOUND VOLTEX"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf3wC8WvNxKZLo8IiCzTtKR/jqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "サイケデリックトランス"
+title = "Moving on"
+artist = "AJURIKA feat.矢吹真央"
+
+[songs.levels]
+light = "13"
+normal = "27"
+hyper = "39"
+ex = "44"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfx1SsIR4RQHkSEsHyP3zcwvjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "デチューン"
 title = "MR.C.C"
@@ -12832,6 +13264,26 @@ id = "22"
 name = "pop'n music ラピストリア"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfyrZ7o7AbrcLA3wtGpWf5qHjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "トランス"
+title = "No Border"
+artist = 'BEMANI Sound Team "dj TAKA" feat.Sana'
+
+[songs.levels]
+light = "17"
+normal = "33"
+hyper = "43"
+ex = "49"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf34k17EFVO%2BOL9wj0AexsqbjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "ヌーディ"
 title = "No more I love you"
@@ -13170,6 +13622,26 @@ id = "12"
 name = "pop'n music 12 いろは"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf4dKDUu/0nFeYxEzv7kwUXnjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "デジタルサイバーロック"
+title = "ONYX"
+artist = "SOUND HOLIC Vs. ZYTOKINE feat. Nana Takahashi"
+
+[songs.levels]
+light = "12"
+normal = "26"
+hyper = "38"
+ex = "48"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "2"
+name = "DanceDanceRevolution"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf4rB13gHLW99t/a6Ue2fd6zjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "サビで突然架空の人名を叫び始めるヴィジュアル"
 title = "Ophelia"
@@ -13466,6 +13938,30 @@ name = "pop'n music うさぎと猫と少年の夢"
 [[songs.bemani]]
 id = "4"
 name = "jubeat"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfz60sdxYBZgebm3bLisitzbjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "トランス BAND"
+title = "pandora-追憶の彼方へ-"
+artist = "ピンクターボ"
+
+[songs.levels]
+light = "7"
+normal = "23"
+hyper = "33"
+ex = "44"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs.bemani]]
+id = "3"
+name = "GITADORA"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf2%2BTOxq90na6JJqbgf%2B/UfLjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -14029,6 +14525,26 @@ id = "15"
 name = "pop'n music 15 ADVENTURE"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf0ZnbAixAE5c4RpdUpsuoYLjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ポルカ2020"
+title = "POLꞰAMAИIA"
+artist = "かめりあ feat. ななひら"
+
+[songs.levels]
+light = "15"
+normal = "29"
+hyper = "42"
+ex = "48"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf15bDFjOXw7CvAg9zIB0hiLjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "レッスン"
 title = "POP-STEP-UP"
@@ -14315,6 +14831,22 @@ name = "SOUND VOLTEX"
 [[songs.bemani]]
 id = "9"
 name = "ノスタルジア"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf3bMvMqZmL5BSTAyyFPa2RXjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ベジグレッシブ"
+title = "Primitive Whimsical Chopped Salad"
+artist = "red glasses feat.池尻家"
+
+[songs.levels]
+light = "16"
+normal = "30"
+hyper = "43"
+ex = "48"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfzDhI6p6ZzBAmu0zZBEYvmPjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -15354,6 +15886,22 @@ id = "16"
 name = "pop'n music 16 PARTY♪"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf/q1ds0VJp11qrtR4uCQGCbjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "チッピンステップ"
+title = "Rushiest Rush"
+artist = "かめりあ"
+
+[songs.levels]
+light = "11"
+normal = "29"
+hyper = "40"
+ex = "46"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf4IEFPvMJogooE7/oSg/NcDjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "ティーラプソディ(UPPER)"
 title = "Russian Caravan Rhapsody(UPPER)"
@@ -15634,6 +16182,22 @@ ex = "49"
 [songs.version]
 id = "27"
 name = "pop'n music UniLab"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf/Waz9KaY4USPUBJHIlpLeHjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ホリデーラウンジ"
+title = "Saturday's Reward"
+artist = 'BEMANI Sound Team "劇団レコード" feat.秋成'
+
+[songs.levels]
+light = "10"
+normal = "26"
+hyper = "38"
+ex = "43"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf/TxNTYmiKMpbZOmcLlWKZvjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -17332,6 +17896,30 @@ id = "9"
 name = "ノスタルジア"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfxSa9NFnAGhJpooO8eKAKmfjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "バトルプログレッシブ"
+title = "Step forward"
+artist = "桜庭　統"
+
+[songs.levels]
+light = "17"
+normal = "31"
+hyper = "43"
+ex = "49"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "3"
+name = "GITADORA"
+
+[[songs.bemani]]
+id = "5"
+name = "REFLEC BEAT"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf5GWmgTZPArL/IsYk0NUXkfjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "クラシック５"
 title = "Step in Space"
@@ -17842,6 +18430,22 @@ name = "jubeat"
 [[songs.bemani]]
 id = "9"
 name = "ノスタルジア"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf6yMmAZd2wiz2FFG/bIGqLrjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "エレクトロサーフロック"
+title = "Surfing Area51"
+artist = "情次２号＆ジン"
+
+[songs.levels]
+light = "11"
+normal = "27"
+hyper = "42"
+ex = "46"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf%2BStSj5wsIN9weK2UTRwBMbjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -18744,6 +19348,22 @@ id = "21"
 name = "pop'n music Sunny Park"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf9XVMsYqB0gyFZNc3u86/NPjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ノア"
+title = "THX 4"
+artist = 'BEMANI Sound Team "Power Of Nature"'
+
+[songs.levels]
+light = "19"
+normal = "34"
+hyper = "44"
+ex = "50"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf1eHJmgL6DZ1lTLT22A2vibjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "ファミリーロック"
 title = "Time has no money"
@@ -19579,6 +20199,46 @@ id = "9"
 name = "ノスタルジア"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf0Sa%2BXEVZogzIQe%2BYzhgx5zjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "トゥインクルポップ BAND"
+title = "Twinkle Wonderland -Sparkle Wonderland-"
+artist = "good-cool"
+
+[songs.levels]
+light = "9"
+normal = "25"
+hyper = "37"
+ex = "45"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "2"
+name = "DanceDanceRevolution"
+
+[[songs.bemani]]
+id = "3"
+name = "GITADORA"
+
+[[songs.bemani]]
+id = "4"
+name = "jubeat"
+
+[[songs.bemani]]
+id = "5"
+name = "REFLEC BEAT"
+
+[[songs.bemani]]
+id = "7"
+name = "BeatStream"
+
+[[songs.bemani]]
+id = "9"
+name = "ノスタルジア"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf/CmJqi9JJVQuPJP93%2Bcy2LjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "トゥインクルデュオ"
 title = "TWINKLING"
@@ -20095,6 +20755,26 @@ name = "pop'n music High☆Cheers!!"
 [[songs.recommendation_categories]]
 id = "1"
 name = "オススメ"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf6fzw/p6ejm/Vn71ScY1IsXjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "リリカルベース"
+title = "Viden"
+artist = "onoken"
+
+[songs.levels]
+light = "11"
+normal = "28"
+hyper = "39"
+ex = "45"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "5"
+name = "REFLEC BEAT"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf99dis1BsZfaiGYWiNSqFE/jqlJZiNmv0LO5pxg%2B6Kdv"
@@ -20963,6 +21643,42 @@ ex = "38"
 [songs.version]
 id = "11"
 name = "pop'n music 11"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfzeLn3HhZYk0TWpDQzx%2BPmrjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "カーホップベース"
+title = "Yum Yum OYACHU"
+artist = 'BEMANI Sound Team "PON" feat.NU-KO'
+
+[songs.levels]
+light = "16"
+normal = "33"
+hyper = "43"
+ex = "48"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfyacXSGitPMqhfQGJaD3xWDjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ミッドナイトスウィング"
+title = "Yuni's Nocturnal Days"
+artist = "かめりあ"
+
+[songs.levels]
+light = "10"
+normal = "26"
+hyper = "41"
+ex = "46"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "2"
+name = "DanceDanceRevolution"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf1S%2B1GdZJsvKcM4fSbrdopnjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -22034,6 +22750,22 @@ id = "9"
 name = "GAME MUSIC"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfzYamVbHIq5zA5F/%2BHwK6mbjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "フォレストファンク"
+title = "嵐の唄"
+artist = "削除"
+
+[songs.levels]
+light = "17"
+normal = "33"
+hyper = "44"
+ex = "49"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf92qJQw2/B9Q4jQL33qF8aTjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "アリスダークネス"
 title = "アリスサイド・キャスリング"
@@ -22155,6 +22887,46 @@ ex = "45"
 [songs.version]
 id = "21"
 name = "pop'n music Sunny Park"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf3YYAKtW%2BOTrJseu2ug9If7jqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ピコピコ電波ソング"
+title = "あるビー！ feat.ころねぽち"
+artist = "ヒゲドライバー"
+
+[songs.levels]
+light = "11"
+normal = "29"
+hyper = "40"
+ex = "46"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf7Bx/Mm1IxF1zU7Odkv/GYzjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ブレスドワルツ"
+title = "アルファ・スカイ"
+artist = "みーに feat. しろさきあや"
+
+[songs.levels]
+light = "13"
+normal = "30"
+hyper = "40"
+ex = "47"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "6"
+name = "SOUND VOLTEX"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf1z4Rz4euMJv0XLbS150ohPjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -23559,6 +24331,26 @@ id = "7"
 name = "NET MUSIC・VOCALOID"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf8X8DUDbfb4IJKIbSyu/u7TjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "キャラバン"
+title = "エトランジェ"
+artist = "藤野マナミ & うさおりーぬ"
+
+[songs.levels]
+light = "7"
+normal = "21"
+hyper = "34"
+ex = "43"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.recommendation_categories]]
+id = "6"
+name = "J-POP"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf8dEUPaHQYwqbhUCEsVNbxnjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "トゥインクルダンス"
 title = "エブリデイ・ラブリデイ"
@@ -23596,6 +24388,26 @@ name = "pop'n music peace"
 [[songs.bemani]]
 id = "6"
 name = "SOUND VOLTEX"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf3p0MQ/YZRi%2BXSa5OYaFL%2BjjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ミュージカルファンタジー"
+title = "円環のヴァルキュリア -lopulla tragedia-"
+artist = "ARM×狐夢想 feat. anporin"
+
+[songs.levels]
+light = "14"
+normal = "30"
+hyper = "42"
+ex = "48"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "5"
+name = "REFLEC BEAT"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf1tz%2BsNVdEoVZRC/juzEaTHjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -25520,6 +26332,22 @@ id = "19"
 name = "pop'n music 19 TUNE STREET"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf1ZuJUDuTXoG7wWT0JOPck3jqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "胸キュン☆マレット(UPPER)"
+title = "キセキはじまり☆(UPPER)"
+artist = "達見 恵 featured by 佐野宏晃"
+
+[songs.levels]
+light = "14"
+normal = "32"
+hyper = "39"
+ex = "46"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfyQEwJlCo9payN4rztWKZm7jqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "ケンドーロック"
 title = "ギターケンドー"
@@ -26277,6 +27105,30 @@ id = "19"
 name = "pop'n music 19 TUNE STREET"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf2TmVi%2BsCHA%2B2SmFmvBrbJfjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ファンタジア"
+title = "昏き甲鉄のヴェルガ"
+artist = "arcane feat.rionos"
+
+[songs.levels]
+light = "8"
+normal = "25"
+hyper = "38"
+ex = "44"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs.bemani]]
+id = "5"
+name = "REFLEC BEAT"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfx5KxJECSjoauPRkMJ5JeyTjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "ナンキョク"
 title = "クラゲータ"
@@ -26526,6 +27378,34 @@ ex = "46"
 [songs.version]
 id = "27"
 name = "pop'n music UniLab"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf8p27u%2Bab00zNXKltVQRKRvjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "昭和レトロ"
+title = "黒紅掬い"
+artist = "猫叉Master feat.霜月はるか"
+
+[songs.levels]
+light = "8"
+normal = "23"
+hyper = "34"
+ex = "41"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs.bemani]]
+id = "5"
+name = "REFLEC BEAT"
+
+[[songs.bemani]]
+id = "6"
+name = "SOUND VOLTEX"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf13oOoIHGNxGDMWiDB2aVzjjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -30272,6 +31152,22 @@ id = "24"
 name = "pop'n music うさぎと猫と少年の夢"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf5wA/o0ByRzn7L3LbB5GZnvjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "カートゥーンクッキング"
+title = "すすめ！キッチンカー"
+artist = "OSTER project feat. Hinatanso"
+
+[songs.levels]
+light = "10"
+normal = "26"
+hyper = "38"
+ex = "46"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf%2B/HL26kGwUn/ZSR/v/BYynjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "マサラ"
 title = "すてきなタブーラ"
@@ -31074,6 +31970,30 @@ id = "9"
 name = "ノスタルジア"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfySbQkTMM446XDtGMhKtf3jjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "バイナリーpf(UPPER)"
+title = "零と弌の鍵の唄(UPPER)"
+artist = "red glasses feat.秋成"
+
+[songs.levels]
+light = "12"
+normal = "27"
+hyper = "42"
+ex = "48"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "3"
+name = "GITADORA"
+
+[[songs.bemani]]
+id = "9"
+name = "ノスタルジア"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfyR%2BFyG5gdeb51oVBQSUo8fjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "零の位相"
 title = "零の位相"
@@ -31492,6 +32412,26 @@ name = "jubeat"
 [[songs.recommendation_categories]]
 id = "3"
 name = "ひなビタ♪"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfy4wHxgijvWv0ku1nsV1XPDjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ヨフカシプロジェクト2"
+title = "そして惨劇は灰色に踊る"
+artist = "ヨフカシプロジェクト"
+
+[songs.levels]
+light = "8"
+normal = "25"
+hyper = "36"
+ex = "42"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.recommendation_categories]]
+id = "9"
+name = "GAME MUSIC"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfwfU%2Bw/7pdh6q9d8VqDNue7jqlJZiNmv0LO5pxg%2B6Kdv"
@@ -34007,6 +34947,54 @@ id = "24"
 name = "pop'n music うさぎと猫と少年の夢"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfwDDcUZRFfaDJojfRnwzI/vjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ベースボールヒロインREMIX"
+title = "轟け！恋のビーンボール！！ (STARDOM Remix)"
+artist = 'RoughSketch Vs. BEMANI Sound Team "L.E.D.-G"'
+
+[songs.levels]
+light = "10"
+normal = "27"
+hyper = "40"
+ex = "46"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs.bemani]]
+id = "2"
+name = "DanceDanceRevolution"
+
+[[songs.bemani]]
+id = "3"
+name = "GITADORA"
+
+[[songs.bemani]]
+id = "4"
+name = "jubeat"
+
+[[songs.bemani]]
+id = "5"
+name = "REFLEC BEAT"
+
+[[songs.bemani]]
+id = "6"
+name = "SOUND VOLTEX"
+
+[[songs.bemani]]
+id = "7"
+name = "BeatStream"
+
+[[songs.bemani]]
+id = "9"
+name = "ノスタルジア"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf9lcpWZjjV9gqKmEA1gjvLLjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "ベースボールヒロイン"
 title = "轟け！恋のビーンボール！！"
@@ -34798,6 +35786,26 @@ id = "9"
 name = "ノスタルジア"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfyYebqlhtK1rDULsFNWd9DzjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "おしゃまスウィング(UPPER)"
+title = "なまいきプリンセス(UPPER)"
+artist = "Dormir"
+
+[songs.levels]
+light = "15"
+normal = "31"
+hyper = "42"
+ex = "48"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "9"
+name = "ノスタルジア"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf3Ub2KuuqTIdhA5cr8roPDXjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "ナマステ☆ダンシング"
 title = "ナマステ☆ダンシング"
@@ -35382,6 +36390,22 @@ id = "3"
 name = "GITADORA"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf61VpGkDXbqRmtbIlwLLZ7PjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "アゲモノハードバップ"
+title = "ハートのフリット"
+artist = "red glasses feat.ゆきまめ"
+
+[songs.levels]
+light = "11"
+normal = "30"
+hyper = "42"
+ex = "47"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfzmczca4Y06fqgEdYmuMh2zjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "ロック"
 title = "パーフェクトイーター"
@@ -35741,6 +36765,46 @@ ex = "38"
 [songs.version]
 id = "21"
 name = "pop'n music Sunny Park"
+
+[[songs.bemani]]
+id = "2"
+name = "DanceDanceRevolution"
+
+[[songs.bemani]]
+id = "3"
+name = "GITADORA"
+
+[[songs.bemani]]
+id = "4"
+name = "jubeat"
+
+[[songs.bemani]]
+id = "5"
+name = "REFLEC BEAT"
+
+[[songs.bemani]]
+id = "9"
+name = "ノスタルジア"
+
+[[songs.recommendation_categories]]
+id = "3"
+name = "ひなビタ♪"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf5SSCcP63arEwqxFJVGc2DnjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "フォーエバーフレンズ(UPPER)"
+title = "走れメロンパン(UPPER)"
+artist = "日向美ビタースイーツ♪"
+
+[songs.levels]
+light = "14"
+normal = "26"
+hyper = "34"
+ex = "45"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
 
 [[songs.bemani]]
 id = "2"
@@ -37761,6 +38825,30 @@ id = "10"
 name = "BEMANI"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfwsbDnKy1lKyn79oxEdSY8LjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "カレッジポップ(UPPER)"
+title = "ペパーミントは私の敵(UPPER)"
+artist = "常盤ゆう"
+
+[songs.levels]
+light = "12"
+normal = "29"
+hyper = "39"
+ex = "45"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "3"
+name = "GITADORA"
+
+[[songs.bemani]]
+id = "10"
+name = "BEMANI"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf7YQIoppjuWb8iSb/%2BNpewrjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "ラブリーツインズ"
 title = "ベビーステップ"
@@ -38433,6 +39521,22 @@ id = "5"
 name = "REFLEC BEAT"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf4Z6mZbx8MEnF5iNItWt/EbjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "フードファイト"
+title = "ホットドッグドカぐいレース!!!!"
+artist = "cosMo＠暴走P"
+
+[songs.levels]
+light = "15"
+normal = "33"
+hyper = "43"
+ex = "49"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfzc10wDhU1h7Zja8tiQV/dbjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "メガネ歌謡"
 title = "ポップミュージック続論"
@@ -39043,6 +40147,26 @@ ex = "41"
 [songs.version]
 id = "9"
 name = "pop'n music 9"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf7HwvFX0P1GGs9uBPQRmB3rjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ヨフカシプロジェクト1"
+title = "まっぷたツートンソウル"
+artist = "ヨフカシプロジェクト"
+
+[songs.levels]
+light = "9"
+normal = "26"
+hyper = "39"
+ex = "46"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.recommendation_categories]]
+id = "9"
+name = "GAME MUSIC"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGfxXt5%2B11TEnf1HGeh48aNTzjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -39738,6 +40862,22 @@ name = "SOUND VOLTEX"
 [[songs.recommendation_categories]]
 id = "3"
 name = "ひなビタ♪"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf0d0m02wSX68cIvKGzeP42HjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "ポップコーンパーティー2"
+title = "ミラクル☆喫茶"
+artist = "Tomoyuki Uchida"
+
+[songs.levels]
+light = "15"
+normal = "30"
+hyper = "42"
+ex = "48"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf6OpHIb4gmVDpOxXjFoNEljjqlJZiNmv0LO5pxg%2B6Kdv"
@@ -41344,6 +42484,30 @@ id = "9"
 name = "ノスタルジア"
 
 [[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf1eHKGvfRejpUc/MZD7tzzTjqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "バルカニックロック"
+title = "乱膳の舞姫"
+artist = 'BEMANI Sound Team "Akhuta Works" feat. mami'
+
+[songs.levels]
+light = "10"
+normal = "28"
+hyper = "40"
+ex = "45"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
+
+[[songs.bemani]]
+id = "1"
+name = "beatmania IIDX"
+
+[[songs.bemani]]
+id = "3"
+name = "GITADORA"
+
+[[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf90Rd%2BY9vSAqGAJqpVh5RrHjqlJZiNmv0LO5pxg%2B6Kdv"
 genre = "シャイポップ2"
 title = "ランデブー・ピュア"
@@ -41543,6 +42707,22 @@ ex = "45"
 [songs.version]
 id = "21"
 name = "pop'n music Sunny Park"
+
+[[songs]]
+image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf3OZYCAFaRwyxtp0ZqjD8S7jqlJZiNmv0LO5pxg%2B6Kdv"
+genre = "クリティカルケルト"
+title = "竜を狩る者"
+artist = "夜影ネコチ"
+
+[songs.levels]
+light = "17"
+normal = "34"
+hyper = "43"
+ex = "49"
+
+[songs.version]
+id = "28"
+name = "pop'n music Jam&Fizz"
 
 [[songs]]
 image_id = "/game/popn/popn29/images/img_binary.html?img=3SCjYzQIaK0pkaxp4g%2BGf8DRBmjkkBlZ8qYxZz46453jqlJZiNmv0LO5pxg%2B6Kdv"
