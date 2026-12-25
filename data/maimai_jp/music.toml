@@ -1,6 +1,6 @@
 name = "maimai_jp"
-count = 1620
-last_updated = "2026-12-10T17:29:24.047512605Z"
+count = 1625
+last_updated = "2026-12-25T09:42:06.104014926Z"
 
 [[songs]]
 id = "1200"
@@ -25899,6 +25899,42 @@ expert = "12"
 master = "14"
 
 [[songs]]
+id = "1038"
+title = "Lunatic Vibes (Reku Mochizuki Remix)"
+title_reading = "LUNATICVIBESREKUMOCHIZUKIREMIX"
+artist = "K-forest remixed by Reku Mochizuki"
+image_id = "de9073c8be8d2f71.png"
+category = "maimai"
+version = "27008"
+release = "2026-12-10"
+is_new = false
+is_locked = true
+
+[songs.dx_levels]
+basic = "4"
+advanced = "8"
+expert = "12"
+master = "14"
+
+[[songs]]
+id = "1039"
+title = "Colorfull:Encounter (K-forest Remix)"
+title_reading = "COLORFULLENCOUNTERKFORESTREMIX"
+artist = "Reku Mochizuki remixed by K-forest"
+image_id = "70807d6ca6dc07f3.png"
+category = "maimai"
+version = "27008"
+release = "2026-12-10"
+is_new = false
+is_locked = true
+
+[songs.dx_levels]
+basic = "4"
+advanced = "8"
+expert = "11+"
+master = "14"
+
+[[songs]]
 id = "1453"
 title = "IMPACT"
 title_reading = "IMPACT"
@@ -25943,7 +25979,7 @@ image_id = "359a8a2c0d28bbd5.png"
 category = "オンゲキ＆CHUNITHM"
 version = "27008"
 release = "2026-12-10"
-is_new = true
+is_new = false
 is_locked = false
 
 [songs.dx_levels]
@@ -25961,7 +25997,7 @@ image_id = "308b1d82aec07df8.png"
 category = "オンゲキ＆CHUNITHM"
 version = "27008"
 release = "2026-12-10"
-is_new = true
+is_new = false
 is_locked = true
 
 [songs.dx_levels]
@@ -25979,7 +26015,7 @@ image_id = "0dc0527bbe7a310c.png"
 category = "オンゲキ＆CHUNITHM"
 version = "27008"
 release = "2026-12-10"
-is_new = true
+is_new = false
 is_locked = true
 
 [songs.dx_levels]
@@ -25997,7 +26033,7 @@ image_id = "bdcf1920bf11dd67.png"
 category = "オンゲキ＆CHUNITHM"
 version = "27008"
 release = "2026-12-10"
-is_new = true
+is_new = false
 is_locked = true
 
 [songs.dx_levels]
@@ -26532,6 +26568,25 @@ expert = "10+"
 master = "13"
 
 [[songs]]
+id = "129"
+title = "What's up? Pop!"
+title_reading = "WHATSUPPOP"
+artist = "Capchii"
+image_id = "aa800376387ce910.png"
+category = "niconico＆ボーカロイド"
+version = "27009"
+release = "2026-12-25"
+is_new = true
+is_locked = false
+
+[songs.dx_levels]
+basic = "6"
+advanced = "8"
+expert = "12"
+master = "13+"
+remaster = "14+"
+
+[[songs]]
 id = "1701"
 title = "[協]Love You"
 title_reading = "LOVEYOU"
@@ -26819,6 +26874,23 @@ is_locked = false
 level = "14+?"
 kanji = "宴"
 comment = "ぼくらのかんがえたさいきょうのまいまい"
+
+[[songs]]
+id = "1608"
+title = "[蛸]ジングルベル"
+title_reading = "シンクルヘル"
+artist = "SEGA Sound Unit [H.]"
+image_id = "5c0567c39670fbf4.png"
+category = "宴会場"
+version = "27009"
+release = "2026-12-25"
+is_new = false
+is_locked = false
+
+[songs.utage]
+level = "13?"
+kanji = "蛸"
+comment = "シングル（でも楽しく遊べる）ヘル"
 
 [[songs]]
 id = "1686"
@@ -27244,6 +27316,23 @@ is_locked = false
 level = "13?"
 kanji = "奏"
 comment = "二人で一つなの クランベリー"
+
+[[songs]]
+id = "1607"
+title = "[蔵]BATTLE NO.1"
+title_reading = "BATTLENO1"
+artist = "TANO*C Sound Team"
+image_id = "7aa3724d12b8a82d.png"
+category = "宴会場"
+version = "27009"
+release = "2026-12-25"
+is_new = false
+is_locked = false
+
+[songs.utage]
+level = "14?"
+kanji = "蔵"
+comment = "DRAFT NO.1"
 
 [[songs]]
 id = "1662"
