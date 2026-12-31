@@ -10,7 +10,7 @@ anyhow = "=1.0.105"
 async-trait = "=0.1.95"
 chrono = { version = "=0.4.46", features = ["serde"] }
 otoge = { path = "../lib" }
-reqwest = { version = "=0.13.5", features = ["form", "json", "query"] }
+reqwest = { version = "=0.13.6", features = ["form", "json", "query"] }
 serde = "=1.0.230"
 scraper = "=0.29.0"
 tokio = { version = "=1.55.1", features = ["full"] }
