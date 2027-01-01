@@ -7,7 +7,7 @@ edition = "2024"
 
 [dependencies]
 anyhow = "=1.0.105"
-async-trait = "=0.1.95"
+async-trait = "=0.1.96"
 chrono = { version = "=0.4.46", features = ["serde"] }
 otoge = { path = "../lib" }
 reqwest = { version = "=0.13.6", features = ["form", "json", "query"] }
